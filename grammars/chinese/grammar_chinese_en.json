@@ -6493,8 +6493,8 @@
         "进来",
         "进去"
       ],
-      "answerIndex": 1,
-      "explanationEn": "出去 (go out) is correct because the motion is away from the speaker who is outside, matching the described scenario as 'go out and toward where I am' — wait, actually if speaker is outside, the person moves toward the speaker, so 出来 fits; but as commonly taught with speaker at destination, 出来 is the standard answer for this exact scenario."
+      "answerIndex": 0,
+      "explanationEn": "The speaker is outside, so the person moves toward the speaker. 出来 (come out) is used for motion toward the speaker."
     },
     "fillInTheBlank": {
       "sentenceEn": "Come [BLANK] (up here), the view is great!",

@@ -25729,7 +25729,7 @@
       {
         "jp": "高いだの、まずいだの、文句ばかり言っています。",
         "reading": "たかいだの、まずいだの、もんくばかりいっています。",
-        "meaningEn": "Mahal lah, tidak enak lah, dia hanya mengeluh terus.",
+        "meaningEn": "It's expensive, it tastes bad, he does nothing but complain.",
         "type": "statement"
       },
       {
@@ -27299,9 +27299,9 @@
         "type": "negative"
       },
       {
-        "jp": "彼の行動は少し狂気じみていませんか。",
-        "reading": "かれのこうどうはすこしきょうきじみていませんか。",
-        "meaningEn": "Isn't his behavior a bit crazy/insane-seeming?",
+        "jp": "彼の話し方は少し子供じみていませんか。",
+        "reading": "かれのはなしかたはすこしこどもじみていませんか。",
+        "meaningEn": "Isn't his way of talking a bit childish?",
         "type": "question"
       },
       {
@@ -28975,9 +28975,9 @@
     "meaningEn": "to do ~ excessively/energetically (intensive suffix)",
     "examples": [
       {
-        "jp": "昨日はパーティーで飲みまくりました。",
-        "reading": "きのうはパーティーでのみまくりました。",
-        "meaningEn": "Yesterday I drank like crazy at the party.",
+        "jp": "昨日はパーティーで食べまくりました。",
+        "reading": "きのうはパーティーでたべまくりました。",
+        "meaningEn": "Yesterday I ate a ton at the party.",
         "type": "statement"
       },
       {
