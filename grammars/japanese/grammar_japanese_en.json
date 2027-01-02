@@ -1,5 +1,773 @@
 [
   {
+    "id": "gr_ja_681",
+    "pattern": "ます・ません・ました・ませんでした",
+    "romaji": "masu, masen, mashita, masen deshita",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "polite verbs: do, do not, did, did not",
+    "examples": [
+      {
+        "jp": "毎朝、パンを食べます。",
+        "reading": "まいあさ、パンをたべます。",
+        "meaningEn": "I eat bread every morning.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は肉を食べません。",
+        "reading": "わたしはにくをたべません。",
+        "meaningEn": "I do not eat meat.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日、寿司を食べました。",
+        "reading": "きのう、すしをたべました。",
+        "meaningEn": "I ate sushi yesterday.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は何も食べませんでした。",
+        "reading": "きのうはなにもたべませんでした。",
+        "meaningEn": "I did not eat anything yesterday.",
+        "type": "negative"
+      },
+      {
+        "jp": "明日、学校に行きます。",
+        "reading": "あした、がっこうにいきます。",
+        "meaningEn": "I will go to school tomorrow.",
+        "type": "positive"
+      },
+      {
+        "jp": "明日は会社に行きません。",
+        "reading": "あしたはかいしゃにいきません。",
+        "meaningEn": "I will not go to the office tomorrow.",
+        "type": "negative"
+      },
+      {
+        "jp": "先週、京都に行きました。",
+        "reading": "せんしゅう、きょうとにいきました。",
+        "meaningEn": "I went to Kyoto last week.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は勉強しませんでした。",
+        "reading": "きのうはべんきょうしませんでした。",
+        "meaningEn": "I did not study yesterday.",
+        "type": "negative"
+      }
+    ],
+    "notesEn": {
+      "formation": "Take the ます form and change only the ending. The front part never changes.\n食べます becomes 食べません, 食べました, 食べませんでした.",
+      "usage": "Used in polite speech, such as with teachers, coworkers, or people you have just met. ます also covers habits and things you will do.",
+      "nuance": "Japanese has no separate future form. 明日行きます means \"I will go tomorrow\"."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "食べます",
+            "positiveRomaji": "tabemasu",
+            "negative": "食べません",
+            "negativeRomaji": "tabemasen"
+          },
+          {
+            "label": "Past",
+            "positive": "食べました",
+            "positiveRomaji": "tabemashita",
+            "negative": "食べませんでした",
+            "negativeRomaji": "tabemasen deshita"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "行きます",
+            "positiveRomaji": "ikimasu",
+            "negative": "行きません",
+            "negativeRomaji": "ikimasen"
+          },
+          {
+            "label": "Past",
+            "positive": "行きました",
+            "positiveRomaji": "ikimashita",
+            "negative": "行きませんでした",
+            "negativeRomaji": "ikimasen deshita"
+          }
+        ]
+      },
+      {
+        "title": "to do",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "します",
+            "positiveRomaji": "shimasu",
+            "negative": "しません",
+            "negativeRomaji": "shimasen"
+          },
+          {
+            "label": "Past",
+            "positive": "しました",
+            "positiveRomaji": "shimashita",
+            "negative": "しませんでした",
+            "negativeRomaji": "shimasen deshita"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日、私は寿司を＿＿。(did not eat)",
+      "options": [
+        "食べませんでした",
+        "食べません",
+        "食べました",
+        "食べます"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "昨日 (yesterday) points to the past, so the negative is ませんでした."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "Last night I [BLANK] (drank) tea.",
+      "sentenceJp": "昨日の夜、お茶を飲み＿＿。",
+      "answer": "ました",
+      "answerReading": "ました",
+      "hintEn": "A completed past action uses ました."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'I do not drink coffee.'",
+      "answer": "私はコーヒーを飲みません。",
+      "answerReading": "わたしはコーヒーをのみません。",
+      "acceptableVariants": [],
+      "hintEn": "The present negative uses ません."
+    }
+  },
+  {
+    "id": "gr_ja_682",
+    "pattern": "ますか・ましたか",
+    "romaji": "masu ka, mashita ka",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "do you ~? and did you ~? (polite questions)",
+    "examples": [
+      {
+        "jp": "朝ご飯を食べましたか。",
+        "reading": "あさごはんをたべましたか。",
+        "meaningEn": "Did you eat breakfast?",
+        "type": "question"
+      },
+      {
+        "jp": "コーヒーを飲みますか。",
+        "reading": "コーヒーをのみますか。",
+        "meaningEn": "Do you drink coffee?",
+        "type": "question"
+      },
+      {
+        "jp": "宿題をしましたか。",
+        "reading": "しゅくだいをしましたか。",
+        "meaningEn": "Did you do your homework?",
+        "type": "question"
+      },
+      {
+        "jp": "昨日、どこに行きましたか。",
+        "reading": "きのう、どこにいきましたか。",
+        "meaningEn": "Where did you go yesterday?",
+        "type": "question"
+      },
+      {
+        "jp": "何を買いましたか。",
+        "reading": "なにをかいましたか。",
+        "meaningEn": "What did you buy?",
+        "type": "question"
+      },
+      {
+        "jp": "いつ日本に行きますか。",
+        "reading": "いつにほんにいきますか。",
+        "meaningEn": "When will you go to Japan?",
+        "type": "question"
+      },
+      {
+        "jp": "はい、もう食べました。",
+        "reading": "はいもうたべました。",
+        "meaningEn": "Yes, I already ate.",
+        "type": "positive"
+      },
+      {
+        "jp": "いいえ、まだです。",
+        "reading": "いいえまだです。",
+        "meaningEn": "No, not yet.",
+        "type": "negative"
+      }
+    ],
+    "notesEn": {
+      "formation": "Add か to the end of the sentence. The word order stays the same.\n食べますか = do you eat?\n食べましたか = did you eat?",
+      "usage": "Answer with はい or いいえ, then repeat the verb.\nはい、食べました = yes, I did.\nいいえ、食べませんでした = no, I did not.\nいいえ、まだです = not yet.",
+      "nuance": "A question with ませんか is usually an invitation, as in 食べませんか = would you like to eat?"
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "食べますか",
+            "positiveRomaji": "tabemasu ka",
+            "negative": "食べませんか",
+            "negativeRomaji": "tabemasen ka"
+          },
+          {
+            "label": "Past",
+            "positive": "食べましたか",
+            "positiveRomaji": "tabemashita ka",
+            "negative": "食べませんでしたか",
+            "negativeRomaji": "tabemasen deshita ka"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "「昼ご飯を食べましたか。」 (not yet)",
+      "options": [
+        "いいえ、まだです。",
+        "はい、食べました。",
+        "はい、食べます。",
+        "いいえ、食べましょう。"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "まだです means \"not yet\" and is the natural reply to ましたか."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "[BLANK] (Did you watch) that movie?",
+      "sentenceJp": "その映画を見＿＿。",
+      "answer": "ましたか",
+      "answerReading": "ましたか",
+      "hintEn": "Questions about the past use ましたか."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'When did you come?'",
+      "answer": "いつ来ましたか。",
+      "answerReading": "いつきましたか。",
+      "acceptableVariants": [],
+      "hintEn": "Question word + verb + ましたか."
+    }
+  },
+  {
+    "id": "gr_ja_683",
+    "pattern": "です・じゃないです・でした・じゃなかったです",
+    "romaji": "desu, ja nai desu, deshita, ja nakatta desu",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "nouns: is, is not, was, was not",
+    "examples": [
+      {
+        "jp": "私は学生です。",
+        "reading": "わたしはがくせいです。",
+        "meaningEn": "I am a student.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は先生じゃないです。",
+        "reading": "わたしはせんせいじゃないです。",
+        "meaningEn": "I am not a teacher.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は日曜日でした。",
+        "reading": "きのうはにちようびでした。",
+        "meaningEn": "Yesterday was Sunday.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は休みじゃなかったです。",
+        "reading": "きのうはやすみじゃなかったです。",
+        "meaningEn": "Yesterday was not a day off.",
+        "type": "negative"
+      },
+      {
+        "jp": "これは私の本じゃないです。",
+        "reading": "これはわたしのほんじゃないです。",
+        "meaningEn": "This is not my book.",
+        "type": "negative"
+      },
+      {
+        "jp": "母は医者でした。",
+        "reading": "はははいしゃでした。",
+        "meaningEn": "My mother was a doctor.",
+        "type": "positive"
+      },
+      {
+        "jp": "今日は雨じゃないです。",
+        "reading": "きょうはあめじゃないです。",
+        "meaningEn": "It is not rainy today.",
+        "type": "negative"
+      },
+      {
+        "jp": "ここは昔学校でした。",
+        "reading": "ここはむかしがっこうでした。",
+        "meaningEn": "This place used to be a school.",
+        "type": "positive"
+      }
+    ],
+    "notesEn": {
+      "formation": "Noun + です, then change the ending.\n学生です becomes 学生じゃないです, 学生でした, 学生じゃなかったです.",
+      "usage": "Used to state identity, jobs, days, and things. The change happens in です, not in the noun.",
+      "nuance": "The more formal versions are ではありません for じゃないです and ではありませんでした for じゃなかったです."
+    },
+    "forms": [
+      {
+        "title": "student",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "学生です",
+            "positiveRomaji": "gakusei desu",
+            "negative": "学生じゃないです",
+            "negativeRomaji": "gakusei ja nai desu"
+          },
+          {
+            "label": "Past",
+            "positive": "学生でした",
+            "positiveRomaji": "gakusei deshita",
+            "negative": "学生じゃなかったです",
+            "negativeRomaji": "gakusei ja nakatta desu"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日は日曜日＿＿。(was Sunday)",
+      "options": [
+        "でした",
+        "です",
+        "じゃないです",
+        "ました"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "昨日 is past and 日曜日 is a noun, so でした is right. ました is only for verbs."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "I am [BLANK] (not) a doctor.",
+      "sentenceJp": "私は医者＿＿。",
+      "answer": "じゃないです",
+      "answerReading": "じゃないです",
+      "hintEn": "Noun negatives use じゃないです."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'This is not water.'",
+      "answer": "これは水じゃないです。",
+      "answerReading": "これはみずじゃないです。",
+      "acceptableVariants": [],
+      "hintEn": "Noun + じゃないです."
+    }
+  },
+  {
+    "id": "gr_ja_684",
+    "pattern": "い・くない・かった・くなかった",
+    "romaji": "i, kunai, katta, kunakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "i-adjectives: is, is not, was, was not",
+    "examples": [
+      {
+        "jp": "この鞄は高いです。",
+        "reading": "このかばんはたかいです。",
+        "meaningEn": "This bag is expensive.",
+        "type": "positive"
+      },
+      {
+        "jp": "この鞄は高くないです。",
+        "reading": "このかばんはたかくないです。",
+        "meaningEn": "This bag is not expensive.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日はとても寒かったです。",
+        "reading": "きのうはとてもさむかったです。",
+        "meaningEn": "It was very cold yesterday.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は暑くなかったです。",
+        "reading": "きのうはあつくなかったです。",
+        "meaningEn": "It was not hot yesterday.",
+        "type": "negative"
+      },
+      {
+        "jp": "映画は面白かったです。",
+        "reading": "えいがはおもしろかったです。",
+        "meaningEn": "The movie was interesting.",
+        "type": "positive"
+      },
+      {
+        "jp": "テストは難しくなかったです。",
+        "reading": "テストはむずかしくなかったです。",
+        "meaningEn": "The test was not difficult.",
+        "type": "negative"
+      },
+      {
+        "jp": "今日は天気がよくないです。",
+        "reading": "きょうはてんきがよくないです。",
+        "meaningEn": "The weather is not good today.",
+        "type": "negative"
+      },
+      {
+        "jp": "駅は遠くないです。",
+        "reading": "えきはとおくないです。",
+        "meaningEn": "The station is not far.",
+        "type": "negative"
+      }
+    ],
+    "notesEn": {
+      "formation": "Drop the final い, then add the ending.\n高い becomes 高くない, 高かった, 高くなかった.\nAdd です to be polite.",
+      "usage": "The past and negative go on the adjective itself, not on です. So it is 高かったです, never 高いでした.",
+      "nuance": "いい (good) is irregular: よくない, よかった, よくなかった."
+    },
+    "forms": [
+      {
+        "title": "expensive, tall",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "高い",
+            "positiveRomaji": "takai",
+            "negative": "高くない",
+            "negativeRomaji": "takakunai"
+          },
+          {
+            "label": "Past",
+            "positive": "高かった",
+            "positiveRomaji": "takakatta",
+            "negative": "高くなかった",
+            "negativeRomaji": "takakunakatta"
+          }
+        ]
+      },
+      {
+        "title": "good",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "いい",
+            "positiveRomaji": "ii",
+            "negative": "よくない",
+            "negativeRomaji": "yokunai"
+          },
+          {
+            "label": "Past",
+            "positive": "よかった",
+            "positiveRomaji": "yokatta",
+            "negative": "よくなかった",
+            "negativeRomaji": "yokunakatta"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日の映画は＿＿。(was interesting)",
+      "options": [
+        "面白かったです",
+        "面白いでした",
+        "面白くないです",
+        "面白いです"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "For past i-adjectives, drop い and add かった. 面白いでした is wrong."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "This food is [BLANK] (not tasty).",
+      "sentenceJp": "この料理はおいし＿＿。",
+      "answer": "くないです",
+      "answerReading": "くないです",
+      "hintEn": "Drop い and add くない."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'It was not cold yesterday.'",
+      "answer": "昨日は寒くなかったです。",
+      "answerReading": "きのうはさむくなかったです。",
+      "acceptableVariants": [],
+      "hintEn": "寒い becomes 寒くなかった."
+    }
+  },
+  {
+    "id": "gr_ja_685",
+    "pattern": "な形: です・じゃない・でした・じゃなかった",
+    "romaji": "desu, ja nai, deshita, ja nakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "na-adjectives: is, is not, was, was not",
+    "examples": [
+      {
+        "jp": "この町は静かです。",
+        "reading": "このまちはしずかです。",
+        "meaningEn": "This town is quiet.",
+        "type": "positive"
+      },
+      {
+        "jp": "この部屋は静かじゃないです。",
+        "reading": "このへやはしずかじゃないです。",
+        "meaningEn": "This room is not quiet.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は暇でした。",
+        "reading": "きのうはひまでした。",
+        "meaningEn": "I was free yesterday.",
+        "type": "positive"
+      },
+      {
+        "jp": "テストは簡単じゃなかったです。",
+        "reading": "テストはかんたんじゃなかったです。",
+        "meaningEn": "The test was not easy.",
+        "type": "negative"
+      },
+      {
+        "jp": "花がとてもきれいでした。",
+        "reading": "はながとてもきれいでした。",
+        "meaningEn": "The flowers were very beautiful.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は魚が好きじゃないです。",
+        "reading": "わたしはさかながすきじゃないです。",
+        "meaningEn": "I do not like fish.",
+        "type": "negative"
+      },
+      {
+        "jp": "先生はとても親切でした。",
+        "reading": "せんせいはとてもしんせつでした。",
+        "meaningEn": "The teacher was very kind.",
+        "type": "positive"
+      },
+      {
+        "jp": "歌が上手じゃないです。",
+        "reading": "うたがじょうずじゃないです。",
+        "meaningEn": "I am not good at singing.",
+        "type": "negative"
+      }
+    ],
+    "notesEn": {
+      "formation": "Same as nouns: adjective + です, then change the ending.\n静かです becomes 静かじゃないです, 静かでした, 静かじゃなかったです.",
+      "usage": "At the end of a sentence な is not used. It only appears before a noun, as in 静かな町 = a quiet town.",
+      "nuance": "きれい and 嫌い end in い but are na-adjectives. So it is きれいじゃない, never きれくない."
+    },
+    "forms": [
+      {
+        "title": "quiet",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "静かです",
+            "positiveRomaji": "shizuka desu",
+            "negative": "静かじゃないです",
+            "negativeRomaji": "shizuka ja nai desu"
+          },
+          {
+            "label": "Past",
+            "positive": "静かでした",
+            "positiveRomaji": "shizuka deshita",
+            "negative": "静かじゃなかったです",
+            "negativeRomaji": "shizuka ja nakatta desu"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "この部屋は＿＿。(is not clean)",
+      "options": [
+        "きれいじゃないです",
+        "きれくないです",
+        "きれいくないです",
+        "きれいじゃなかったです"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "きれい is a na-adjective, so its negative is きれいじゃないです."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "Yesterday I [BLANK] (was free).",
+      "sentenceJp": "昨日は暇＿＿。",
+      "answer": "でした",
+      "answerReading": "でした",
+      "hintEn": "Past na-adjectives use でした."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'This job is not easy.'",
+      "answer": "この仕事は簡単じゃないです。",
+      "answerReading": "このしごとはかんたんじゃないです。",
+      "acceptableVariants": [],
+      "hintEn": "Na-adjective + じゃないです."
+    }
+  },
+  {
+    "id": "gr_ja_686",
+    "pattern": "る・ない・た・なかった",
+    "romaji": "ru, nai, ta, nakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningEn": "casual verbs: do, do not, did, did not",
+    "examples": [
+      {
+        "jp": "毎日、日本語を勉強する。",
+        "reading": "まいにち、にほんごをべんきょうする。",
+        "meaningEn": "I study Japanese every day.",
+        "type": "positive"
+      },
+      {
+        "jp": "今日はどこにも行かない。",
+        "reading": "きょうはどこにもいかない。",
+        "meaningEn": "I am not going anywhere today.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日、友達と映画を見た。",
+        "reading": "きのう、ともだちとえいがをみた。",
+        "meaningEn": "I watched a movie with a friend yesterday.",
+        "type": "positive"
+      },
+      {
+        "jp": "朝ご飯を食べなかった。",
+        "reading": "あさごはんをたべなかった。",
+        "meaningEn": "I did not eat breakfast.",
+        "type": "negative"
+      },
+      {
+        "jp": "もう昼ご飯食べた？",
+        "reading": "もうひるごはんたべた？",
+        "meaningEn": "Did you eat lunch already?",
+        "type": "question"
+      },
+      {
+        "jp": "私はコーヒーを飲まない。",
+        "reading": "わたしはコーヒーをのまない。",
+        "meaningEn": "I do not drink coffee.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は学校に行かなかった。",
+        "reading": "きのうはがっこうにいかなかった。",
+        "meaningEn": "I did not go to school yesterday.",
+        "type": "negative"
+      },
+      {
+        "jp": "明日、また来る。",
+        "reading": "あした、またくる。",
+        "meaningEn": "I will come again tomorrow.",
+        "type": "positive"
+      }
+    ],
+    "notesEn": {
+      "formation": "Ru-verbs (食べる): drop る, then add ない, た, なかった.\nU-verbs (飲む, 行く): the final sound changes, giving 飲まない, 飲んだ, 飲まなかった.\nIrregular: する becomes しない, した. 来る becomes こない, きた.",
+      "usage": "Used with friends and family. To ask a question, just raise your tone at the end: 食べた？ = did you eat?",
+      "nuance": "ある (to exist) has a special negative: ない. Its past is なかった."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "食べる",
+            "positiveRomaji": "taberu",
+            "negative": "食べない",
+            "negativeRomaji": "tabenai"
+          },
+          {
+            "label": "Past",
+            "positive": "食べた",
+            "positiveRomaji": "tabeta",
+            "negative": "食べなかった",
+            "negativeRomaji": "tabenakatta"
+          }
+        ]
+      },
+      {
+        "title": "to drink",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "飲む",
+            "positiveRomaji": "nomu",
+            "negative": "飲まない",
+            "negativeRomaji": "nomanai"
+          },
+          {
+            "label": "Past",
+            "positive": "飲んだ",
+            "positiveRomaji": "nonda",
+            "negative": "飲まなかった",
+            "negativeRomaji": "nomanakatta"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "行く",
+            "positiveRomaji": "iku",
+            "negative": "行かない",
+            "negativeRomaji": "ikanai"
+          },
+          {
+            "label": "Past",
+            "positive": "行った",
+            "positiveRomaji": "itta",
+            "negative": "行かなかった",
+            "negativeRomaji": "ikanakatta"
+          }
+        ]
+      },
+      {
+        "title": "to do",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "する",
+            "positiveRomaji": "suru",
+            "negative": "しない",
+            "negativeRomaji": "shinai"
+          },
+          {
+            "label": "Past",
+            "positive": "した",
+            "positiveRomaji": "shita",
+            "negative": "しなかった",
+            "negativeRomaji": "shinakatta"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日は学校に＿＿。(did not go)",
+      "options": [
+        "行かなかった",
+        "行かない",
+        "行った",
+        "行くない"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "The casual past negative uses なかった: 行かない becomes 行かなかった."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "I [BLANK] (do not eat) fish.",
+      "sentenceJp": "私は魚を食べ＿＿。",
+      "answer": "ない",
+      "answerReading": "ない",
+      "hintEn": "Ru-verbs: drop る and add ない."
+    },
+    "constructionQuiz": {
+      "promptEn": "Say in Japanese: 'I did not watch TV yesterday.'",
+      "answer": "昨日テレビを見なかった。",
+      "answerReading": "きのうテレビをみなかった。",
+      "acceptableVariants": [],
+      "hintEn": "見る becomes 見なかった."
+    }
+  },
+  {
     "id": "gr_ja_1",
     "pattern": "ちゃいけない・じゃいけない",
     "romaji": "cha ikenai / ja ikenai",

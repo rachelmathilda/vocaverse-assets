@@ -1,5 +1,780 @@
 [
   {
+    "id": "ko_grammar_901",
+    "pattern": "아/어요・안・았/었어요・안 았/었어요",
+    "romaji": "a/eoyo, an, at/eosseoyo, an at/eosseoyo",
+    "meaning": "Kata kerja sopan: melakukan, tidak melakukan, sudah melakukan, tidak melakukan (lampau).",
+    "notes": {
+      "formation": "Negatif: taruh 안 tepat sebelum kata kerja.\nLampau: ganti akhiran 아/어요 dengan 았/었어요.\n먹어요 jadi 안 먹어요, 먹었어요, 안 먹었어요.",
+      "usage": "Ini bentuk sopan sehari-hari. Bisa dipakai ke hampir semua orang, termasuk yang baru dikenal. Bentuk 먹어요 juga dipakai untuk kebiasaan dan rencana dekat.",
+      "nuance": "Untuk kata kerja benda + 하다, 안 ditaruh di tengah: 공부 안 해요, bukan 안 공부해요. Kalau tidak bisa karena terhalang, pakai 못: 못 가요 = tidak bisa pergi."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "먹어요",
+            "positiveRomaji": "meogeoyo",
+            "negative": "안 먹어요",
+            "negativeRomaji": "an meogeoyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "먹었어요",
+            "positiveRomaji": "meogeosseoyo",
+            "negative": "안 먹었어요",
+            "negativeRomaji": "an meogeosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "가요",
+            "positiveRomaji": "gayo",
+            "negative": "안 가요",
+            "negativeRomaji": "an gayo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "갔어요",
+            "positiveRomaji": "gasseoyo",
+            "negative": "안 갔어요",
+            "negativeRomaji": "an gasseoyo"
+          }
+        ]
+      },
+      {
+        "title": "belajar",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "공부해요",
+            "positiveRomaji": "gongbuhaeyo",
+            "negative": "공부 안 해요",
+            "negativeRomaji": "gongbu an haeyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "공부했어요",
+            "positiveRomaji": "gongbuhaesseoyo",
+            "negative": "공부 안 했어요",
+            "negativeRomaji": "gongbu an haesseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 아침마다 빵을 먹어요.",
+        "romaja": "jeoneun achimmada ppangeul meogeoyo.",
+        "meaning": "Saya makan roti setiap pagi.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 고기를 안 먹어요.",
+        "romaja": "jeoneun gogireul an meogeoyo.",
+        "meaning": "Saya tidak makan daging.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 영화를 봤어요.",
+        "romaja": "eoje yeonghwareul bwasseoyo.",
+        "meaning": "Kemarin saya menonton film.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 아무것도 안 먹었어요.",
+        "romaja": "eojeneun amugeotdo an meogeosseoyo.",
+        "meaning": "Kemarin saya tidak makan apa pun.",
+        "type": "negative"
+      },
+      {
+        "hangul": "내일 학교에 가요.",
+        "romaja": "naeil hakgyoe gayo.",
+        "meaning": "Besok saya pergi ke sekolah.",
+        "type": "positive"
+      },
+      {
+        "hangul": "내일은 회사에 안 가요.",
+        "romaja": "naeireun hoesae an gayo.",
+        "meaning": "Besok saya tidak pergi ke kantor.",
+        "type": "negative"
+      },
+      {
+        "hangul": "지난주에 부산에 갔어요.",
+        "romaja": "jinanjue busane gasseoyo.",
+        "meaning": "Minggu lalu saya pergi ke Busan.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 공부 안 했어요.",
+        "romaja": "eojeneun gongbu an haesseoyo.",
+        "meaning": "Kemarin saya tidak belajar.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "어제 저는 밥을 ＿＿. (tidak makan)",
+      "options": [
+        "안 먹었어요",
+        "안 먹어요",
+        "먹었어요",
+        "먹어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "어제 (kemarin) menunjukkan lampau, jadi 안 + 먹었어요."
+    },
+    "fillInTheBlank": {
+      "sentence": "Saya [BLANK] (tidak pergi) ke sekolah kemarin.",
+      "sentenceHangul": "어제 학교에 ___.",
+      "answer": "안 갔어요",
+      "answerReading": "an gasseoyo",
+      "hint": "안 + bentuk lampau 갔어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Saya tidak minum kopi.'",
+      "answer": "저는 커피를 안 마셔요.",
+      "answerReading": "jeoneun keopireul an masyeoyo.",
+      "acceptableVariants": [],
+      "hint": "안 tepat sebelum 마셔요."
+    }
+  },
+  {
+    "id": "ko_grammar_902",
+    "pattern": "아/어요?・았/었어요?",
+    "romaji": "a/eoyo?, at/eosseoyo?",
+    "meaning": "Pertanyaan: apakah ~? dan apakah sudah / tadi ~?",
+    "notes": {
+      "formation": "Kalimatnya sama persis dengan pernyataan. Cukup naikkan nada di akhir.\n먹어요? = apakah kamu makan?\n먹었어요? = apakah kamu sudah makan?",
+      "usage": "Jawab dengan 네 (ya) atau 아니요 (tidak), lalu ulangi kata kerjanya.\n네, 먹었어요 = ya, sudah makan.\n아니요, 안 먹었어요 = tidak, saya tidak makan.\n아직 안 먹었어요 = belum makan.",
+      "nuance": "\"Belum\" memakai 아직 + 안 + bentuk lampau: 아직 안 했어요 = belum mengerjakan."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "먹어요?",
+            "positiveRomaji": "meogeoyo?",
+            "negative": "안 먹어요?",
+            "negativeRomaji": "an meogeoyo?"
+          },
+          {
+            "label": "Lampau",
+            "positive": "먹었어요?",
+            "positiveRomaji": "meogeosseoyo?",
+            "negative": "안 먹었어요?",
+            "negativeRomaji": "an meogeosseoyo?"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "아침을 먹었어요?",
+        "romaja": "achimeul meogeosseoyo?",
+        "meaning": "Apakah kamu sudah sarapan?",
+        "type": "question"
+      },
+      {
+        "hangul": "커피를 마셔요?",
+        "romaja": "keopireul masyeoyo?",
+        "meaning": "Apakah kamu minum kopi?",
+        "type": "question"
+      },
+      {
+        "hangul": "숙제를 했어요?",
+        "romaja": "sukjereul haesseoyo?",
+        "meaning": "Apakah kamu sudah mengerjakan PR?",
+        "type": "question"
+      },
+      {
+        "hangul": "어제 어디에 갔어요?",
+        "romaja": "eoje eodie gasseoyo?",
+        "meaning": "Kemarin kamu pergi ke mana?",
+        "type": "question"
+      },
+      {
+        "hangul": "뭐를 샀어요?",
+        "romaja": "mworeul sasseoyo?",
+        "meaning": "Kamu beli apa?",
+        "type": "question"
+      },
+      {
+        "hangul": "언제 한국에 가요?",
+        "romaja": "eonje hanguge gayo?",
+        "meaning": "Kapan kamu pergi ke Korea?",
+        "type": "question"
+      },
+      {
+        "hangul": "네, 벌써 먹었어요.",
+        "romaja": "ne beolsseo meogeosseoyo.",
+        "meaning": "Ya, saya sudah makan.",
+        "type": "positive"
+      },
+      {
+        "hangul": "아니요, 아직 안 먹었어요.",
+        "romaja": "aniyo ajik an meogeosseoyo.",
+        "meaning": "Belum, saya belum makan.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "점심을 먹었어요? (belum)",
+      "options": [
+        "아직 안 먹었어요",
+        "네, 먹었어요",
+        "네, 먹어요",
+        "안 먹어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "아직 안 + bentuk lampau berarti \"belum\"."
+    },
+    "fillInTheBlank": {
+      "sentence": "Apakah kamu [BLANK] (sudah menonton) film itu?",
+      "sentenceHangul": "그 영화를 ___?",
+      "answer": "봤어요",
+      "answerReading": "bwasseoyo",
+      "hint": "Pakai bentuk lampau dengan nada naik."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Kapan kamu datang?'",
+      "answer": "언제 왔어요?",
+      "answerReading": "eonje wasseoyo?",
+      "acceptableVariants": [],
+      "hint": "Kata tanya + bentuk lampau."
+    }
+  },
+  {
+    "id": "ko_grammar_903",
+    "pattern": "이에요/예요・이/가 아니에요・이었어요/였어요・이/가 아니었어요",
+    "romaji": "ieyo/yeyo, i/ga anieyo, ieosseoyo/yeosseoyo, i/ga anieosseoyo",
+    "meaning": "Kata benda: adalah, bukan, dulu adalah, dulu bukan.",
+    "notes": {
+      "formation": "Berakhir konsonan: 학생이에요, 학생이었어요.\nBerakhir vokal: 의사예요, 의사였어요.\nNegatif: kata benda + 이/가 아니에요. Lampaunya 이/가 아니었어요.",
+      "usage": "Dipakai untuk identitas, pekerjaan, hari, dan benda.",
+      "nuance": "Jangan pakai 안 untuk kata benda. 안 학생이에요 itu salah. Yang benar 학생이 아니에요."
+    },
+    "forms": [
+      {
+        "title": "pelajar",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "학생이에요",
+            "positiveRomaji": "haksaengieyo",
+            "negative": "학생이 아니에요",
+            "negativeRomaji": "haksaengi anieyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "학생이었어요",
+            "positiveRomaji": "haksaengieosseoyo",
+            "negative": "학생이 아니었어요",
+            "negativeRomaji": "haksaengi anieosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "dokter",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "의사예요",
+            "positiveRomaji": "uisayeyo",
+            "negative": "의사가 아니에요",
+            "negativeRomaji": "uisaga anieyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "의사였어요",
+            "positiveRomaji": "uisayeosseoyo",
+            "negative": "의사가 아니었어요",
+            "negativeRomaji": "uisaga anieosseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 대학생이에요.",
+        "romaja": "jeoneun daehaksaengieyo.",
+        "meaning": "Saya mahasiswa.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 선생님이 아니에요.",
+        "romaja": "jeoneun seonsaengnimi anieyo.",
+        "meaning": "Saya bukan guru.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 일요일이었어요.",
+        "romaja": "eojeneun iryoirieosseoyo.",
+        "meaning": "Kemarin hari Minggu.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 휴일이 아니었어요.",
+        "romaja": "eojeneun hyuiri anieosseoyo.",
+        "meaning": "Kemarin bukan hari libur.",
+        "type": "negative"
+      },
+      {
+        "hangul": "이것은 제 책이 아니에요.",
+        "romaja": "igeoseun je chaegi anieyo.",
+        "meaning": "Ini bukan buku saya.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어머니는 의사였어요.",
+        "romaja": "eomeonineun uisayeosseoyo.",
+        "meaning": "Ibu saya dulu dokter.",
+        "type": "positive"
+      },
+      {
+        "hangul": "여기는 옛날에 학교였어요.",
+        "romaja": "yeogineun yennare hakgyoyeosseoyo.",
+        "meaning": "Dulu tempat ini sekolah.",
+        "type": "positive"
+      },
+      {
+        "hangul": "그 사람은 제 친구가 아니에요.",
+        "romaja": "geu sarameun je chinguga anieyo.",
+        "meaning": "Orang itu bukan teman saya.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "저는 의사＿＿. (bukan)",
+      "options": [
+        "가 아니에요",
+        "안 이에요",
+        "안 예요",
+        "이 안 해요"
+      ],
+      "answerIndex": 0,
+      "explanation": "Negatif kata benda memakai 이/가 아니에요. 의사 berakhir vokal, jadi 가."
+    },
+    "fillInTheBlank": {
+      "sentence": "Kemarin [BLANK] (hari Sabtu).",
+      "sentenceHangul": "어제는 토요일___.",
+      "answer": "이었어요",
+      "answerReading": "ieosseoyo",
+      "hint": "토요일 berakhir konsonan, jadi 이었어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Ini bukan air.'",
+      "answer": "이것은 물이 아니에요.",
+      "answerReading": "igeoseun muri anieyo.",
+      "acceptableVariants": [],
+      "hint": "물 berakhir konsonan, jadi 물이 아니에요."
+    }
+  },
+  {
+    "id": "ko_grammar_904",
+    "pattern": "커요・안 커요・컸어요・안 컸어요",
+    "romaji": "keoyo, an keoyo, keosseoyo, an keosseoyo",
+    "meaning": "Kata sifat: ~, tidak ~, tadi ~, tadi tidak ~.",
+    "notes": {
+      "formation": "Kata sifat Korea berubah seperti kata kerja.\n커요 jadi 안 커요, 컸어요, 안 컸어요.\nNegatif juga bisa pakai 지 않아요: 크지 않아요, 크지 않았어요.",
+      "usage": "Artinya sama. 안 lebih sering di percakapan, sedangkan 지 않아요 terdengar lebih halus dan cocok untuk kata sifat yang panjang.",
+      "nuance": "Beberapa kata punya lawan sendiri: 있어요 (ada) jadi 없어요, 맛있어요 (enak) jadi 맛없어요, 재미있어요 (seru) jadi 재미없어요."
+    },
+    "forms": [
+      {
+        "title": "besar",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "커요",
+            "positiveRomaji": "keoyo",
+            "negative": "안 커요",
+            "negativeRomaji": "an keoyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "컸어요",
+            "positiveRomaji": "keosseoyo",
+            "negative": "안 컸어요",
+            "negativeRomaji": "an keosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "mahal",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "비싸요",
+            "positiveRomaji": "bissayo",
+            "negative": "비싸지 않아요",
+            "negativeRomaji": "bissaji anayo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "비쌌어요",
+            "positiveRomaji": "bissasseoyo",
+            "negative": "비싸지 않았어요",
+            "negativeRomaji": "bissaji anasseoyo"
+          }
+        ]
+      },
+      {
+        "title": "ada",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "있어요",
+            "positiveRomaji": "isseoyo",
+            "negative": "없어요",
+            "negativeRomaji": "eopseoyo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "있었어요",
+            "positiveRomaji": "isseosseoyo",
+            "negative": "없었어요",
+            "negativeRomaji": "eopseosseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "이 가방은 비싸요.",
+        "romaja": "i gabangeun bissayo.",
+        "meaning": "Tas ini mahal.",
+        "type": "positive"
+      },
+      {
+        "hangul": "이 가방은 안 비싸요.",
+        "romaja": "i gabangeun an bissayo.",
+        "meaning": "Tas ini tidak mahal.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 너무 추웠어요.",
+        "romaja": "eojeneun neomu chuwosseoyo.",
+        "meaning": "Kemarin dingin sekali.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 안 더웠어요.",
+        "romaja": "eojeneun an deowosseoyo.",
+        "meaning": "Kemarin tidak panas.",
+        "type": "negative"
+      },
+      {
+        "hangul": "영화가 재미있었어요.",
+        "romaja": "yeonghwaga jaemiisseosseoyo.",
+        "meaning": "Filmnya seru.",
+        "type": "positive"
+      },
+      {
+        "hangul": "시험이 어렵지 않았어요.",
+        "romaja": "siheomi eoryeopji anasseoyo.",
+        "meaning": "Ujiannya tidak sulit.",
+        "type": "negative"
+      },
+      {
+        "hangul": "오늘은 날씨가 좋지 않아요.",
+        "romaja": "oneureun nalssiga jochi anayo.",
+        "meaning": "Hari ini cuacanya tidak bagus.",
+        "type": "negative"
+      },
+      {
+        "hangul": "지금은 시간이 없어요.",
+        "romaja": "jigeumeun sigani eopseoyo.",
+        "meaning": "Sekarang saya tidak ada waktu.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "이 음식은 ＿＿. (tidak enak)",
+      "options": [
+        "맛없어요",
+        "안 맛있었어요",
+        "맛있었어요",
+        "맛있어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lawan 맛있어요 adalah 맛없어요."
+    },
+    "fillInTheBlank": {
+      "sentence": "Rumah ini [BLANK] (tidak besar).",
+      "sentenceHangul": "이 집은 ___.",
+      "answer": "안 커요",
+      "answerReading": "an keoyo",
+      "hint": "안 + 커요. 크지 않아요 juga benar."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Kemarin tidak dingin.'",
+      "answer": "어제는 안 추웠어요.",
+      "answerReading": "eojeneun an chuwosseoyo.",
+      "acceptableVariants": [],
+      "hint": "안 + bentuk lampau 추웠어요."
+    }
+  },
+  {
+    "id": "ko_grammar_905",
+    "pattern": "습니다・지 않습니다・았/었습니다・지 않았습니다",
+    "romaji": "seumnida, ji anseumnida, at/eotseumnida, ji anatseumnida",
+    "meaning": "Bentuk formal: melakukan, tidak melakukan, sudah melakukan, tidak melakukan (lampau).",
+    "notes": {
+      "formation": "Batang berakhir konsonan + 습니다: 먹습니다.\nBatang berakhir vokal + ㅂ니다: 갑니다.\nNegatif: batang + 지 않습니다. Lampau: 았/었습니다. Negatif lampau: 지 않았습니다.",
+      "usage": "Dipakai di berita, presentasi, rapat, pengumuman, dan tulisan resmi. Untuk bertanya, ganti 다 dengan 까: 먹습니까?",
+      "nuance": "Di bentuk formal, 지 않습니다 lebih umum daripada 안. Kata bendanya: 학생입니다 (adalah) dan 학생이 아닙니다 (bukan)."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "먹습니다",
+            "positiveRomaji": "meokseumnida",
+            "negative": "먹지 않습니다",
+            "negativeRomaji": "meokji anseumnida"
+          },
+          {
+            "label": "Lampau",
+            "positive": "먹었습니다",
+            "positiveRomaji": "meogeotseumnida",
+            "negative": "먹지 않았습니다",
+            "negativeRomaji": "meokji anatseumnida"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "갑니다",
+            "positiveRomaji": "gamnida",
+            "negative": "가지 않습니다",
+            "negativeRomaji": "gaji anseumnida"
+          },
+          {
+            "label": "Lampau",
+            "positive": "갔습니다",
+            "positiveRomaji": "gatseumnida",
+            "negative": "가지 않았습니다",
+            "negativeRomaji": "gaji anatseumnida"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 매일 회사에 갑니다.",
+        "romaja": "jeoneun maeil hoesae gamnida.",
+        "meaning": "Saya pergi ke kantor setiap hari.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 술을 마시지 않습니다.",
+        "romaja": "jeoneun sureul masiji anseumnida.",
+        "meaning": "Saya tidak minum alkohol.",
+        "type": "negative"
+      },
+      {
+        "hangul": "회의가 세 시에 끝났습니다.",
+        "romaja": "hoeuiga se sie kkeunnatseumnida.",
+        "meaning": "Rapatnya selesai jam tiga.",
+        "type": "positive"
+      },
+      {
+        "hangul": "기차가 아직 도착하지 않았습니다.",
+        "romaja": "gichaga ajik dochakaji anatseumnida.",
+        "meaning": "Keretanya belum tiba.",
+        "type": "negative"
+      },
+      {
+        "hangul": "오늘은 가게가 문을 열지 않습니다.",
+        "romaja": "oneureun gagega muneul yeolji anseumnida.",
+        "meaning": "Hari ini tokonya tidak buka.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 이메일을 보냈습니다.",
+        "romaja": "eoje imeireul bonaetseumnida.",
+        "meaning": "Kemarin saya mengirim email.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 한국 사람이 아닙니다.",
+        "romaja": "jeoneun hanguk sarami animnida.",
+        "meaning": "Saya bukan orang Korea.",
+        "type": "negative"
+      },
+      {
+        "hangul": "한국어를 공부합니다.",
+        "romaja": "hangugeoreul gongbuhamnida.",
+        "meaning": "Saya belajar bahasa Korea.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "어제 회의에 ＿＿. (tidak pergi, formal)",
+      "options": [
+        "가지 않았습니다",
+        "가지 않습니다",
+        "갔습니다",
+        "갑니다"
+      ],
+      "answerIndex": 0,
+      "explanation": "Negatif lampau formal: batang 가 + 지 않았습니다."
+    },
+    "fillInTheBlank": {
+      "sentence": "Saya [BLANK] (tidak makan) daging. (formal)",
+      "sentenceHangul": "저는 고기를 먹___.",
+      "answer": "지 않습니다",
+      "answerReading": "ji anseumnida",
+      "hint": "Batang 먹 + 지 않습니다."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Saya tidak minum kopi. (formal)'",
+      "answer": "저는 커피를 마시지 않습니다.",
+      "answerReading": "jeoneun keopireul masiji anseumnida.",
+      "acceptableVariants": [],
+      "hint": "마시 + 지 않습니다."
+    }
+  },
+  {
+    "id": "ko_grammar_906",
+    "pattern": "아/어・안 아/어・았/었어・안 았/었어",
+    "romaji": "a/eo, an a/eo, at/eosseo, an at/eosseo",
+    "meaning": "Bentuk kasual (banmal): melakukan, tidak, sudah, tidak (lampau).",
+    "notes": {
+      "formation": "Buang 요 dari bentuk sopan.\n먹어요 jadi 먹어. 안 먹었어요 jadi 안 먹었어.\nKata benda: 학생이야, 의사야. Negatifnya 학생이 아니야.",
+      "usage": "Hanya untuk teman dekat, adik, atau orang yang jelas lebih muda dan sudah akrab.",
+      "nuance": "Kalau ragu, pakai bentuk 요. Di bentuk kasual, 저 (saya) berubah jadi 나 (aku), 네 jadi 응, dan 아니요 jadi 아니."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "먹어",
+            "positiveRomaji": "meogeo",
+            "negative": "안 먹어",
+            "negativeRomaji": "an meogeo"
+          },
+          {
+            "label": "Lampau",
+            "positive": "먹었어",
+            "positiveRomaji": "meogeosseo",
+            "negative": "안 먹었어",
+            "negativeRomaji": "an meogeosseo"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "가",
+            "positiveRomaji": "ga",
+            "negative": "안 가",
+            "negativeRomaji": "an ga"
+          },
+          {
+            "label": "Lampau",
+            "positive": "갔어",
+            "positiveRomaji": "gasseo",
+            "negative": "안 갔어",
+            "negativeRomaji": "an gasseo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "나는 매일 한국어를 공부해.",
+        "romaja": "naneun maeil hangugeoreul gongbuhae.",
+        "meaning": "Aku belajar bahasa Korea setiap hari.",
+        "type": "positive"
+      },
+      {
+        "hangul": "나는 오늘 아무 데도 안 가.",
+        "romaja": "naneun oneul amu dedo an ga.",
+        "meaning": "Hari ini aku tidak pergi ke mana pun.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 친구랑 영화를 봤어.",
+        "romaja": "eoje chingurang yeonghwareul bwasseo.",
+        "meaning": "Kemarin aku nonton film bareng teman.",
+        "type": "positive"
+      },
+      {
+        "hangul": "아침을 안 먹었어.",
+        "romaja": "achimeul an meogeosseo.",
+        "meaning": "Aku tidak sarapan.",
+        "type": "negative"
+      },
+      {
+        "hangul": "벌써 점심 먹었어?",
+        "romaja": "beolsseo jeomsim meogeosseo?",
+        "meaning": "Sudah makan siang?",
+        "type": "question"
+      },
+      {
+        "hangul": "나는 커피를 안 마셔.",
+        "romaja": "naneun keopireul an masyeo.",
+        "meaning": "Aku tidak minum kopi.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 학교에 안 갔어.",
+        "romaja": "eojeneun hakgyoe an gasseo.",
+        "meaning": "Kemarin aku tidak pergi ke sekolah.",
+        "type": "negative"
+      },
+      {
+        "hangul": "내일 또 올게.",
+        "romaja": "naeil tto olge.",
+        "meaning": "Besok aku datang lagi.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "어제 학교에 ＿＿. (tidak pergi, kasual)",
+      "options": [
+        "안 갔어",
+        "안 가",
+        "갔어",
+        "안 갔어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bentuk kasual lampau negatif: 안 갔어. 안 갔어요 itu bentuk sopan."
+    },
+    "fillInTheBlank": {
+      "sentence": "Aku [BLANK] (tidak makan) ikan.",
+      "sentenceHangul": "나는 생선을 ___.",
+      "answer": "안 먹어",
+      "answerReading": "an meogeo",
+      "hint": "Buang 요 dari 안 먹어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Terjemahkan: 'Aku tidak nonton TV kemarin.'",
+      "answer": "어제 텔레비전을 안 봤어.",
+      "answerReading": "eoje tellebijeoneul an bwasseo.",
+      "acceptableVariants": [],
+      "hint": "안 + 봤어."
+    }
+  },
+  {
     "id": "ko_grammar_001",
     "pattern": "N이/가 있다",
     "meaning": "Untuk memiliki/mempunyai sesuatu.",

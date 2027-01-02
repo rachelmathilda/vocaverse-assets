@@ -1,5 +1,614 @@
 [
   {
+    "id": "gr_zh_901",
+    "pattern": "吃・不吃・吃了・没吃",
+    "romaji": "chī, bù chī, chī le, méi chī",
+    "meaningId": "Kata kerja: melakukan, tidak melakukan, sudah melakukan, belum / tidak jadi melakukan.",
+    "notesId": {
+      "formation": "Kata kerja tidak pernah berubah. Cukup tambah kata kecil.\nTidak: 不 + kata kerja.\nSudah: kata kerja + 了.\nBelum / tadi tidak: 没 + kata kerja, tanpa 了.",
+      "usage": "不 untuk kebiasaan, keinginan, dan masa depan. 没 untuk hal yang belum atau tidak terjadi.\n我不去 = saya tidak mau / tidak akan pergi.\n我没去 = saya tidak pergi (kemarin).",
+      "nuance": "没 dan 了 tidak dipakai bersamaan. 我没吃了 itu salah, yang benar 我没吃. Nada 不 berubah jadi bú sebelum nada keempat: 不去 dibaca bú qù."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang / kebiasaan",
+            "positive": "吃",
+            "positiveRomaji": "chī",
+            "negative": "不吃",
+            "negativeRomaji": "bù chī"
+          },
+          {
+            "label": "Sudah terjadi",
+            "positive": "吃了",
+            "positiveRomaji": "chī le",
+            "negative": "没吃",
+            "negativeRomaji": "méi chī"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang / kebiasaan",
+            "positive": "去",
+            "positiveRomaji": "qù",
+            "negative": "不去",
+            "negativeRomaji": "bú qù"
+          },
+          {
+            "label": "Sudah terjadi",
+            "positive": "去了",
+            "positiveRomaji": "qù le",
+            "negative": "没去",
+            "negativeRomaji": "méi qù"
+          }
+        ]
+      },
+      {
+        "title": "membeli",
+        "rows": [
+          {
+            "label": "Sekarang / kebiasaan",
+            "positive": "买",
+            "positiveRomaji": "mǎi",
+            "negative": "不买",
+            "negativeRomaji": "bù mǎi"
+          },
+          {
+            "label": "Sudah terjadi",
+            "positive": "买了",
+            "positiveRomaji": "mǎi le",
+            "negative": "没买",
+            "negativeRomaji": "méi mǎi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我每天吃面包。",
+        "pinyin": "wǒ měi tiān chī miàn bāo.",
+        "meaningId": "Saya makan roti setiap hari.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我不吃肉。",
+        "pinyin": "wǒ bù chī ròu.",
+        "meaningId": "Saya tidak makan daging.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我昨天买了一本书。",
+        "pinyin": "wǒ zuó tiān mǎi le yì běn shū.",
+        "meaningId": "Kemarin saya membeli sebuah buku.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我昨天没吃早饭。",
+        "pinyin": "wǒ zuó tiān méi chī zǎo fàn.",
+        "meaningId": "Kemarin saya tidak sarapan.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我明天去学校。",
+        "pinyin": "wǒ míng tiān qù xué xiào.",
+        "meaningId": "Besok saya pergi ke sekolah.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我明天不去公司。",
+        "pinyin": "wǒ míng tiān bú qù gōng sī.",
+        "meaningId": "Besok saya tidak pergi ke kantor.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "她昨天没来学校。",
+        "pinyin": "tā zuó tiān méi lái xué xiào.",
+        "meaningId": "Kemarin dia tidak datang ke sekolah.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他已经走了。",
+        "pinyin": "tā yǐ jīng zǒu le.",
+        "meaningId": "Dia sudah pergi.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "我昨天＿＿早饭。(tidak makan)",
+      "options": [
+        "没吃",
+        "不吃了",
+        "没吃了",
+        "吃了"
+      ],
+      "answerIndex": 0,
+      "explanationId": "Hal yang tidak terjadi memakai 没, dan 了 harus hilang."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Saya [BLANK] (tidak minum) kopi.",
+      "sentenceHanzi": "我___咖啡。",
+      "answer": "不喝",
+      "answerReading": "bù hē",
+      "hintId": "Kebiasaan memakai 不."
+    },
+    "constructionQuiz": {
+      "promptId": "Terjemahkan: 'Saya kemarin tidak pergi.'",
+      "answer": "我昨天没去。",
+      "answerReading": "wǒ zuó tiān méi qù.",
+      "acceptableVariants": [],
+      "hintId": "没 + kata kerja, tanpa 了."
+    }
+  },
+  {
+    "id": "gr_zh_902",
+    "pattern": "吗・了吗・还没",
+    "romaji": "ma, le ma, hái méi",
+    "meaningId": "Pertanyaan: apakah ~?, apakah sudah ~?, dan jawaban \"belum\".",
+    "notesId": {
+      "formation": "Tambahkan 吗 di akhir kalimat. Urutan katanya tetap.\n你吃吗？ = apakah kamu makan?\n你吃了吗？ = apakah kamu sudah makan?",
+      "usage": "Jawab dengan mengulang kata kerjanya.\n吃了 = sudah makan.\n没吃 = tidak makan.\n还没吃 = belum makan.\nCara lain bertanya: 你吃不吃？ atau 你吃了没有？",
+      "nuance": "Kalau sudah ada kata tanya seperti 什么 atau 哪儿, jangan tambah 吗. 你买什么吗 itu salah, yang benar 你买什么？"
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang / kebiasaan",
+            "positive": "吃吗？",
+            "positiveRomaji": "chī ma?",
+            "negative": "不吃吗？",
+            "negativeRomaji": "bù chī ma?"
+          },
+          {
+            "label": "Sudah terjadi",
+            "positive": "吃了吗？",
+            "positiveRomaji": "chī le ma?",
+            "negative": "没吃吗？",
+            "negativeRomaji": "méi chī ma?"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "你吃早饭了吗？",
+        "pinyin": "nǐ chī zǎo fàn le ma?",
+        "meaningId": "Apakah kamu sudah sarapan?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你喝咖啡吗？",
+        "pinyin": "nǐ hē kā fēi ma?",
+        "meaningId": "Apakah kamu minum kopi?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你做作业了吗？",
+        "pinyin": "nǐ zuò zuò yè le ma?",
+        "meaningId": "Apakah kamu sudah mengerjakan PR?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你昨天去哪儿了？",
+        "pinyin": "nǐ zuó tiān qù nǎr le?",
+        "meaningId": "Kemarin kamu pergi ke mana?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你买了什么？",
+        "pinyin": "nǐ mǎi le shén me?",
+        "meaningId": "Kamu beli apa?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你什么时候去中国？",
+        "pinyin": "nǐ shén me shí hou qù zhōng guó?",
+        "meaningId": "Kapan kamu pergi ke Tiongkok?",
+        "type": "question"
+      },
+      {
+        "hanzi": "我已经吃了。",
+        "pinyin": "wǒ yǐ jīng chī le.",
+        "meaningId": "Saya sudah makan.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我还没吃。",
+        "pinyin": "wǒ hái méi chī.",
+        "meaningId": "Saya belum makan.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "你吃午饭了吗？ (belum)",
+      "options": [
+        "还没吃",
+        "吃了",
+        "不吃了吗",
+        "已经吃了"
+      ],
+      "answerIndex": 0,
+      "explanationId": "还没 + kata kerja berarti \"belum\"."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Apakah kamu suka teh [BLANK]?",
+      "sentenceHanzi": "你喜欢茶___？",
+      "answer": "吗",
+      "answerReading": "ma",
+      "hintId": "Pertanyaan ya/tidak memakai 吗."
+    },
+    "constructionQuiz": {
+      "promptId": "Terjemahkan: 'Apakah dia sudah datang?'",
+      "answer": "他来了吗？",
+      "answerReading": "tā lái le ma?",
+      "acceptableVariants": [],
+      "hintId": "Kata kerja + 了吗."
+    }
+  },
+  {
+    "id": "gr_zh_903",
+    "pattern": "是・不是",
+    "romaji": "shì, bú shì",
+    "meaningId": "Kata benda: adalah, bukan. Untuk masa lampau bentuknya sama.",
+    "notesId": {
+      "formation": "A + 是 + B = A adalah B.\nA + 不是 + B = A bukan B.\nUntuk \"dulu\", tambahkan 以前 (dulu) atau 昨天 (kemarin). 是 tidak berubah.",
+      "usage": "Dipakai untuk identitas, pekerjaan, dan benda. Bertanya dengan 吗 atau 是不是: 你是学生吗？ atau 你是不是学生？",
+      "nuance": "是 tidak pernah memakai 没 atau 了. 没是 dan 是了 itu salah. Untuk kata sifat juga jangan pakai 是: 她很漂亮, bukan 她是漂亮."
+    },
+    "forms": [
+      {
+        "title": "pelajar",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "是学生",
+            "positiveRomaji": "shì xué sheng",
+            "negative": "不是学生",
+            "negativeRomaji": "bú shì xué sheng"
+          },
+          {
+            "label": "Dulu",
+            "positive": "以前是学生",
+            "positiveRomaji": "yǐ qián shì xué sheng",
+            "negative": "以前不是学生",
+            "negativeRomaji": "yǐ qián bú shì xué sheng"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我是大学生。",
+        "pinyin": "wǒ shì dà xué shēng.",
+        "meaningId": "Saya mahasiswa.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我不是老师。",
+        "pinyin": "wǒ bú shì lǎo shī.",
+        "meaningId": "Saya bukan guru.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "昨天是星期天。",
+        "pinyin": "zuó tiān shì xīng qī tiān.",
+        "meaningId": "Kemarin hari Minggu.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "这不是我的书。",
+        "pinyin": "zhè bú shì wǒ de shū.",
+        "meaningId": "Ini bukan buku saya.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我妈妈以前是医生。",
+        "pinyin": "wǒ mā ma yǐ qián shì yī shēng.",
+        "meaningId": "Ibu saya dulu dokter.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "他以前不是老师。",
+        "pinyin": "tā yǐ qián bú shì lǎo shī.",
+        "meaningId": "Dulu dia bukan guru.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他不是中国人。",
+        "pinyin": "tā bú shì zhōng guó rén.",
+        "meaningId": "Dia bukan orang Tiongkok.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "你是学生吗？",
+        "pinyin": "nǐ shì xué sheng ma?",
+        "meaningId": "Apakah kamu pelajar?",
+        "type": "question"
+      }
+    ],
+    "quiz": {
+      "question": "他以前＿＿医生。(bukan)",
+      "options": [
+        "不是",
+        "没是",
+        "是了",
+        "没有"
+      ],
+      "answerIndex": 0,
+      "explanationId": "是 selalu dinegatifkan dengan 不, juga untuk masa lampau."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Ini [BLANK] (bukan) air.",
+      "sentenceHanzi": "这___水。",
+      "answer": "不是",
+      "answerReading": "bú shì",
+      "hintId": "Bukan = 不是."
+    },
+    "constructionQuiz": {
+      "promptId": "Terjemahkan: 'Saya bukan dokter.'",
+      "answer": "我不是医生。",
+      "answerReading": "wǒ bú shì yī shēng.",
+      "acceptableVariants": [],
+      "hintId": "Orang + 不是 + pekerjaan."
+    }
+  },
+  {
+    "id": "gr_zh_904",
+    "pattern": "很・不・不太",
+    "romaji": "hěn, bù, bú tài",
+    "meaningId": "Kata sifat: ~, tidak ~, tidak terlalu ~. Untuk masa lampau bentuknya sama.",
+    "notesId": {
+      "formation": "Positif: 很 + kata sifat. 很 di sini cuma penghubung, tidak selalu berarti \"sangat\".\nNegatif: 不 + kata sifat.\nLebih halus: 不太 + kata sifat.",
+      "usage": "Untuk masa lampau cukup tambah kata waktu: 昨天很冷 = kemarin dingin, 昨天不冷 = kemarin tidak dingin.",
+      "nuance": "Kata sifat + 了 berarti berubah, bukan lampau: 天气冷了 = cuacanya jadi dingin. Untuk 有, negatifnya selalu 没有."
+    },
+    "forms": [
+      {
+        "title": "dingin",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "很冷",
+            "positiveRomaji": "hěn lěng",
+            "negative": "不冷",
+            "negativeRomaji": "bù lěng"
+          },
+          {
+            "label": "Kemarin",
+            "positive": "昨天很冷",
+            "positiveRomaji": "zuó tiān hěn lěng",
+            "negative": "昨天不冷",
+            "negativeRomaji": "zuó tiān bù lěng"
+          }
+        ]
+      },
+      {
+        "title": "mahal",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "很贵",
+            "positiveRomaji": "hěn guì",
+            "negative": "不贵",
+            "negativeRomaji": "bú guì"
+          },
+          {
+            "label": "Dulu",
+            "positive": "以前很贵",
+            "positiveRomaji": "yǐ qián hěn guì",
+            "negative": "以前不贵",
+            "negativeRomaji": "yǐ qián bú guì"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "这个包很贵。",
+        "pinyin": "zhè gè bāo hěn guì.",
+        "meaningId": "Tas ini mahal.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "这个包不贵。",
+        "pinyin": "zhè gè bāo bú guì.",
+        "meaningId": "Tas ini tidak mahal.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "昨天很冷。",
+        "pinyin": "zuó tiān hěn lěng.",
+        "meaningId": "Kemarin dingin.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "昨天不热。",
+        "pinyin": "zuó tiān bú rè.",
+        "meaningId": "Kemarin tidak panas.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "考试不太难。",
+        "pinyin": "kǎo shì bú tài nán.",
+        "meaningId": "Ujiannya tidak terlalu sulit.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "今天天气不好。",
+        "pinyin": "jīn tiān tiān qì bù hǎo.",
+        "meaningId": "Hari ini cuacanya tidak bagus.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我今天不忙。",
+        "pinyin": "wǒ jīn tiān bù máng.",
+        "meaningId": "Hari ini saya tidak sibuk.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "那个电影很有意思。",
+        "pinyin": "nà gè diàn yǐng hěn yǒu yì si.",
+        "meaningId": "Film itu seru.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "昨天＿＿。(tidak dingin)",
+      "options": [
+        "不冷",
+        "没冷",
+        "不冷了吗",
+        "冷了"
+      ],
+      "answerIndex": 0,
+      "explanationId": "Kata sifat dinegatifkan dengan 不, juga untuk kemarin."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Kamar ini [BLANK] (tidak besar).",
+      "sentenceHanzi": "这个房间___。",
+      "answer": "不大",
+      "answerReading": "bú dà",
+      "hintId": "不 + kata sifat."
+    },
+    "constructionQuiz": {
+      "promptId": "Terjemahkan: 'Saya tidak lelah.'",
+      "answer": "我不累。",
+      "answerReading": "wǒ bú lèi.",
+      "acceptableVariants": [],
+      "hintId": "不 + 累."
+    }
+  },
+  {
+    "id": "gr_zh_905",
+    "pattern": "有・没有・过・没过",
+    "romaji": "yǒu, méi yǒu, guo, méi guo",
+    "meaningId": "Punya / tidak punya, dan pernah / tidak pernah.",
+    "notesId": {
+      "formation": "Punya: 有. Tidak punya: 没有.\nPernah: kata kerja + 过.\nTidak pernah: 没 + kata kerja + 过.",
+      "usage": "去过 = pernah pergi (pengalaman hidup). 去了 = sudah pergi (kejadian tertentu).",
+      "nuance": "有 tidak pernah memakai 不. 不有 itu salah. Beda dengan 了, 过 tetap dipakai walaupun ada 没: 没去过."
+    },
+    "forms": [
+      {
+        "title": "punya waktu",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "有时间",
+            "positiveRomaji": "yǒu shí jiān",
+            "negative": "没有时间",
+            "negativeRomaji": "méi yǒu shí jiān"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Pengalaman",
+            "positive": "去过",
+            "positiveRomaji": "qù guo",
+            "negative": "没去过",
+            "negativeRomaji": "méi qù guo"
+          }
+        ]
+      },
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Pengalaman",
+            "positive": "吃过",
+            "positiveRomaji": "chī guo",
+            "negative": "没吃过",
+            "negativeRomaji": "méi chī guo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我有一个弟弟。",
+        "pinyin": "wǒ yǒu yí gè dì di.",
+        "meaningId": "Saya punya satu adik laki-laki.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我没有哥哥。",
+        "pinyin": "wǒ méi yǒu gē ge.",
+        "meaningId": "Saya tidak punya kakak laki-laki.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我今天没有时间。",
+        "pinyin": "wǒ jīn tiān méi yǒu shí jiān.",
+        "meaningId": "Hari ini saya tidak ada waktu.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我去过北京。",
+        "pinyin": "wǒ qù guo běi jīng.",
+        "meaningId": "Saya pernah ke Beijing.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我没去过中国。",
+        "pinyin": "wǒ méi qù guo zhōng guó.",
+        "meaningId": "Saya belum pernah ke Tiongkok.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他没看过这个电影。",
+        "pinyin": "tā méi kàn guo zhè gè diàn yǐng.",
+        "meaningId": "Dia belum pernah menonton film ini.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "你吃过中国菜吗？",
+        "pinyin": "nǐ chī guo zhōng guó cài ma?",
+        "meaningId": "Apakah kamu pernah makan masakan Tiongkok?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你有时间吗？",
+        "pinyin": "nǐ yǒu shí jiān ma?",
+        "meaningId": "Apakah kamu ada waktu?",
+        "type": "question"
+      }
+    ],
+    "quiz": {
+      "question": "我＿＿日本。(belum pernah ke)",
+      "options": [
+        "没去过",
+        "不去过",
+        "没去了",
+        "不有去"
+      ],
+      "answerIndex": 0,
+      "explanationId": "Belum pernah: 没 + kata kerja + 过."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Saya [BLANK] (tidak punya) mobil.",
+      "sentenceHanzi": "我___车。",
+      "answer": "没有",
+      "answerReading": "méi yǒu",
+      "hintId": "Negatif 有 selalu 没有."
+    },
+    "constructionQuiz": {
+      "promptId": "Terjemahkan: 'Saya belum pernah minum teh ini.'",
+      "answer": "我没喝过这个茶。",
+      "answerReading": "wǒ méi hē guo zhè gè chá.",
+      "acceptableVariants": [],
+      "hintId": "没 + 喝过."
+    }
+  },
+  {
     "id": "gr_zh_1",
     "meaningId": "Awalan 小- (kecil/panggilan sayang) dan 第- (penanda bilangan tingkat)",
     "notesId": {

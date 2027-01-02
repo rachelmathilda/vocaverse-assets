@@ -1,5 +1,773 @@
 [
   {
+    "id": "gr_ja_681",
+    "pattern": "ます・ません・ました・ませんでした",
+    "romaji": "masu, masen, mashita, masen deshita",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "kata kerja sopan: melakukan, tidak melakukan, sudah melakukan, tidak melakukan (lampau)",
+    "examples": [
+      {
+        "jp": "毎朝、パンを食べます。",
+        "reading": "まいあさ、パンをたべます。",
+        "meaningId": "Saya makan roti setiap pagi.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は肉を食べません。",
+        "reading": "わたしはにくをたべません。",
+        "meaningId": "Saya tidak makan daging.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日、寿司を食べました。",
+        "reading": "きのう、すしをたべました。",
+        "meaningId": "Kemarin saya makan sushi.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は何も食べませんでした。",
+        "reading": "きのうはなにもたべませんでした。",
+        "meaningId": "Kemarin saya tidak makan apa pun.",
+        "type": "negative"
+      },
+      {
+        "jp": "明日、学校に行きます。",
+        "reading": "あした、がっこうにいきます。",
+        "meaningId": "Besok saya pergi ke sekolah.",
+        "type": "positive"
+      },
+      {
+        "jp": "明日は会社に行きません。",
+        "reading": "あしたはかいしゃにいきません。",
+        "meaningId": "Besok saya tidak pergi ke kantor.",
+        "type": "negative"
+      },
+      {
+        "jp": "先週、京都に行きました。",
+        "reading": "せんしゅう、きょうとにいきました。",
+        "meaningId": "Minggu lalu saya pergi ke Kyoto.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は勉強しませんでした。",
+        "reading": "きのうはべんきょうしませんでした。",
+        "meaningId": "Kemarin saya tidak belajar.",
+        "type": "negative"
+      }
+    ],
+    "notesId": {
+      "formation": "Ambil bentuk ます, lalu ganti akhirannya. Bagian depannya tidak pernah berubah.\n食べます jadi 食べません, 食べました, 食べませんでした.",
+      "usage": "Dipakai saat bicara sopan, misalnya ke guru, rekan kerja, atau orang yang baru dikenal. ます juga dipakai untuk kebiasaan dan hal yang akan dilakukan.",
+      "nuance": "Bahasa Jepang tidak punya bentuk khusus untuk masa depan. 明日行きます berarti \"besok saya akan pergi\"."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "食べます",
+            "positiveRomaji": "tabemasu",
+            "negative": "食べません",
+            "negativeRomaji": "tabemasen"
+          },
+          {
+            "label": "Lampau",
+            "positive": "食べました",
+            "positiveRomaji": "tabemashita",
+            "negative": "食べませんでした",
+            "negativeRomaji": "tabemasen deshita"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "行きます",
+            "positiveRomaji": "ikimasu",
+            "negative": "行きません",
+            "negativeRomaji": "ikimasen"
+          },
+          {
+            "label": "Lampau",
+            "positive": "行きました",
+            "positiveRomaji": "ikimashita",
+            "negative": "行きませんでした",
+            "negativeRomaji": "ikimasen deshita"
+          }
+        ]
+      },
+      {
+        "title": "melakukan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "します",
+            "positiveRomaji": "shimasu",
+            "negative": "しません",
+            "negativeRomaji": "shimasen"
+          },
+          {
+            "label": "Lampau",
+            "positive": "しました",
+            "positiveRomaji": "shimashita",
+            "negative": "しませんでした",
+            "negativeRomaji": "shimasen deshita"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日、私は寿司を＿＿。(tidak makan)",
+      "options": [
+        "食べませんでした",
+        "食べません",
+        "食べました",
+        "食べます"
+      ],
+      "answerIndex": 0,
+      "explanationId": "昨日 (kemarin) menunjukkan waktu lampau, jadi bentuk negatifnya ませんでした."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Tadi malam saya [BLANK] (minum) teh.",
+      "sentenceJp": "昨日の夜、お茶を飲み＿＿。",
+      "answer": "ました",
+      "answerReading": "ました",
+      "hintId": "Kejadian lampau yang positif memakai ました."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Saya tidak minum kopi.'",
+      "answer": "私はコーヒーを飲みません。",
+      "answerReading": "わたしはコーヒーをのみません。",
+      "acceptableVariants": [],
+      "hintId": "Negatif sekarang memakai ません."
+    }
+  },
+  {
+    "id": "gr_ja_682",
+    "pattern": "ますか・ましたか",
+    "romaji": "masu ka, mashita ka",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "apakah ~? dan apakah sudah / tadi ~? (pertanyaan sopan)",
+    "examples": [
+      {
+        "jp": "朝ご飯を食べましたか。",
+        "reading": "あさごはんをたべましたか。",
+        "meaningId": "Apakah kamu sudah sarapan?",
+        "type": "question"
+      },
+      {
+        "jp": "コーヒーを飲みますか。",
+        "reading": "コーヒーをのみますか。",
+        "meaningId": "Apakah kamu minum kopi?",
+        "type": "question"
+      },
+      {
+        "jp": "宿題をしましたか。",
+        "reading": "しゅくだいをしましたか。",
+        "meaningId": "Apakah kamu sudah mengerjakan PR?",
+        "type": "question"
+      },
+      {
+        "jp": "昨日、どこに行きましたか。",
+        "reading": "きのう、どこにいきましたか。",
+        "meaningId": "Kemarin kamu pergi ke mana?",
+        "type": "question"
+      },
+      {
+        "jp": "何を買いましたか。",
+        "reading": "なにをかいましたか。",
+        "meaningId": "Kamu beli apa?",
+        "type": "question"
+      },
+      {
+        "jp": "いつ日本に行きますか。",
+        "reading": "いつにほんにいきますか。",
+        "meaningId": "Kapan kamu pergi ke Jepang?",
+        "type": "question"
+      },
+      {
+        "jp": "はい、もう食べました。",
+        "reading": "はいもうたべました。",
+        "meaningId": "Ya, saya sudah makan.",
+        "type": "positive"
+      },
+      {
+        "jp": "いいえ、まだです。",
+        "reading": "いいえまだです。",
+        "meaningId": "Tidak, belum.",
+        "type": "negative"
+      }
+    ],
+    "notesId": {
+      "formation": "Tambahkan か di akhir kalimat. Urutan katanya tetap sama.\n食べますか = apakah kamu makan?\n食べましたか = apakah kamu sudah makan?",
+      "usage": "Jawab dengan はい atau いいえ, lalu ulangi kata kerjanya.\nはい、食べました = ya, sudah makan.\nいいえ、食べませんでした = tidak, saya tidak makan.\nいいえ、まだです = belum.",
+      "nuance": "Pertanyaan ませんか biasanya sebuah ajakan, misalnya 食べませんか = mau makan bareng?"
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "食べますか",
+            "positiveRomaji": "tabemasu ka",
+            "negative": "食べませんか",
+            "negativeRomaji": "tabemasen ka"
+          },
+          {
+            "label": "Lampau",
+            "positive": "食べましたか",
+            "positiveRomaji": "tabemashita ka",
+            "negative": "食べませんでしたか",
+            "negativeRomaji": "tabemasen deshita ka"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "「昼ご飯を食べましたか。」 (belum)",
+      "options": [
+        "いいえ、まだです。",
+        "はい、食べました。",
+        "はい、食べます。",
+        "いいえ、食べましょう。"
+      ],
+      "answerIndex": 0,
+      "explanationId": "まだです berarti \"belum\" dan jadi jawaban yang alami untuk ましたか."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Apakah kamu [BLANK] (sudah menonton) film itu?",
+      "sentenceJp": "その映画を見＿＿。",
+      "answer": "ましたか",
+      "answerReading": "ましたか",
+      "hintId": "Bertanya tentang hal yang sudah terjadi memakai ましたか."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Kapan kamu datang?'",
+      "answer": "いつ来ましたか。",
+      "answerReading": "いつきましたか。",
+      "acceptableVariants": [],
+      "hintId": "Kata tanya + kata kerja + ましたか."
+    }
+  },
+  {
+    "id": "gr_ja_683",
+    "pattern": "です・じゃないです・でした・じゃなかったです",
+    "romaji": "desu, ja nai desu, deshita, ja nakatta desu",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "kata benda: adalah, bukan, dulu adalah, dulu bukan",
+    "examples": [
+      {
+        "jp": "私は学生です。",
+        "reading": "わたしはがくせいです。",
+        "meaningId": "Saya pelajar.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は先生じゃないです。",
+        "reading": "わたしはせんせいじゃないです。",
+        "meaningId": "Saya bukan guru.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は日曜日でした。",
+        "reading": "きのうはにちようびでした。",
+        "meaningId": "Kemarin hari Minggu.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は休みじゃなかったです。",
+        "reading": "きのうはやすみじゃなかったです。",
+        "meaningId": "Kemarin bukan hari libur.",
+        "type": "negative"
+      },
+      {
+        "jp": "これは私の本じゃないです。",
+        "reading": "これはわたしのほんじゃないです。",
+        "meaningId": "Ini bukan buku saya.",
+        "type": "negative"
+      },
+      {
+        "jp": "母は医者でした。",
+        "reading": "はははいしゃでした。",
+        "meaningId": "Ibu saya dulu dokter.",
+        "type": "positive"
+      },
+      {
+        "jp": "今日は雨じゃないです。",
+        "reading": "きょうはあめじゃないです。",
+        "meaningId": "Hari ini tidak hujan.",
+        "type": "negative"
+      },
+      {
+        "jp": "ここは昔学校でした。",
+        "reading": "ここはむかしがっこうでした。",
+        "meaningId": "Dulu tempat ini sekolah.",
+        "type": "positive"
+      }
+    ],
+    "notesId": {
+      "formation": "Kata benda + です, lalu ganti akhirannya.\n学生です jadi 学生じゃないです, 学生でした, 学生じゃなかったです.",
+      "usage": "Dipakai untuk menyatakan identitas, pekerjaan, hari, dan benda. Perubahannya ada di です, bukan di kata bendanya.",
+      "nuance": "Versi yang lebih formal: じゃないです jadi ではありません dan じゃなかったです jadi ではありませんでした."
+    },
+    "forms": [
+      {
+        "title": "pelajar",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "学生です",
+            "positiveRomaji": "gakusei desu",
+            "negative": "学生じゃないです",
+            "negativeRomaji": "gakusei ja nai desu"
+          },
+          {
+            "label": "Lampau",
+            "positive": "学生でした",
+            "positiveRomaji": "gakusei deshita",
+            "negative": "学生じゃなかったです",
+            "negativeRomaji": "gakusei ja nakatta desu"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日は日曜日＿＿。(hari Minggu)",
+      "options": [
+        "でした",
+        "です",
+        "じゃないです",
+        "ました"
+      ],
+      "answerIndex": 0,
+      "explanationId": "昨日 adalah waktu lampau dan 日曜日 kata benda, jadi でした. ました hanya untuk kata kerja."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Saya [BLANK] (bukan) dokter.",
+      "sentenceJp": "私は医者＿＿。",
+      "answer": "じゃないです",
+      "answerReading": "じゃないです",
+      "hintId": "Negatif kata benda memakai じゃないです."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Ini bukan air.'",
+      "answer": "これは水じゃないです。",
+      "answerReading": "これはみずじゃないです。",
+      "acceptableVariants": [],
+      "hintId": "Kata benda + じゃないです."
+    }
+  },
+  {
+    "id": "gr_ja_684",
+    "pattern": "い・くない・かった・くなかった",
+    "romaji": "i, kunai, katta, kunakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "kata sifat-い: ~, tidak ~, tadi ~, tadi tidak ~",
+    "examples": [
+      {
+        "jp": "この鞄は高いです。",
+        "reading": "このかばんはたかいです。",
+        "meaningId": "Tas ini mahal.",
+        "type": "positive"
+      },
+      {
+        "jp": "この鞄は高くないです。",
+        "reading": "このかばんはたかくないです。",
+        "meaningId": "Tas ini tidak mahal.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日はとても寒かったです。",
+        "reading": "きのうはとてもさむかったです。",
+        "meaningId": "Kemarin dingin sekali.",
+        "type": "positive"
+      },
+      {
+        "jp": "昨日は暑くなかったです。",
+        "reading": "きのうはあつくなかったです。",
+        "meaningId": "Kemarin tidak panas.",
+        "type": "negative"
+      },
+      {
+        "jp": "映画は面白かったです。",
+        "reading": "えいがはおもしろかったです。",
+        "meaningId": "Filmnya seru.",
+        "type": "positive"
+      },
+      {
+        "jp": "テストは難しくなかったです。",
+        "reading": "テストはむずかしくなかったです。",
+        "meaningId": "Ujiannya tidak sulit.",
+        "type": "negative"
+      },
+      {
+        "jp": "今日は天気がよくないです。",
+        "reading": "きょうはてんきがよくないです。",
+        "meaningId": "Hari ini cuacanya tidak bagus.",
+        "type": "negative"
+      },
+      {
+        "jp": "駅は遠くないです。",
+        "reading": "えきはとおくないです。",
+        "meaningId": "Stasiunnya tidak jauh.",
+        "type": "negative"
+      }
+    ],
+    "notesId": {
+      "formation": "Buang い di akhir, lalu tambahkan akhirannya.\n高い jadi 高くない, 高かった, 高くなかった.\nTambahkan です supaya sopan.",
+      "usage": "Waktu lampau dan negatif melekat di kata sifatnya, bukan di です. Jadi 高かったです, bukan 高いでした.",
+      "nuance": "いい (bagus) berubah tidak beraturan: よくない, よかった, よくなかった."
+    },
+    "forms": [
+      {
+        "title": "mahal, tinggi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "高い",
+            "positiveRomaji": "takai",
+            "negative": "高くない",
+            "negativeRomaji": "takakunai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "高かった",
+            "positiveRomaji": "takakatta",
+            "negative": "高くなかった",
+            "negativeRomaji": "takakunakatta"
+          }
+        ]
+      },
+      {
+        "title": "bagus",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "いい",
+            "positiveRomaji": "ii",
+            "negative": "よくない",
+            "negativeRomaji": "yokunai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "よかった",
+            "positiveRomaji": "yokatta",
+            "negative": "よくなかった",
+            "negativeRomaji": "yokunakatta"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日の映画は＿＿。(seru)",
+      "options": [
+        "面白かったです",
+        "面白いでした",
+        "面白くないです",
+        "面白いです"
+      ],
+      "answerIndex": 0,
+      "explanationId": "Kata sifat-い lampau: buang い lalu tambah かった. 面白いでした itu salah."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Makanan ini [BLANK] (tidak enak).",
+      "sentenceJp": "この料理はおいし＿＿。",
+      "answer": "くないです",
+      "answerReading": "くないです",
+      "hintId": "Buang い lalu tambah くない."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Kemarin tidak dingin.'",
+      "answer": "昨日は寒くなかったです。",
+      "answerReading": "きのうはさむくなかったです。",
+      "acceptableVariants": [],
+      "hintId": "寒い jadi 寒くなかった."
+    }
+  },
+  {
+    "id": "gr_ja_685",
+    "pattern": "な形: です・じゃない・でした・じゃなかった",
+    "romaji": "desu, ja nai, deshita, ja nakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "kata sifat-な: ~, tidak ~, tadi ~, tadi tidak ~",
+    "examples": [
+      {
+        "jp": "この町は静かです。",
+        "reading": "このまちはしずかです。",
+        "meaningId": "Kota ini tenang.",
+        "type": "positive"
+      },
+      {
+        "jp": "この部屋は静かじゃないです。",
+        "reading": "このへやはしずかじゃないです。",
+        "meaningId": "Kamar ini tidak tenang.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は暇でした。",
+        "reading": "きのうはひまでした。",
+        "meaningId": "Kemarin saya senggang.",
+        "type": "positive"
+      },
+      {
+        "jp": "テストは簡単じゃなかったです。",
+        "reading": "テストはかんたんじゃなかったです。",
+        "meaningId": "Ujiannya tidak mudah.",
+        "type": "negative"
+      },
+      {
+        "jp": "花がとてもきれいでした。",
+        "reading": "はながとてもきれいでした。",
+        "meaningId": "Bunganya indah sekali.",
+        "type": "positive"
+      },
+      {
+        "jp": "私は魚が好きじゃないです。",
+        "reading": "わたしはさかながすきじゃないです。",
+        "meaningId": "Saya tidak suka ikan.",
+        "type": "negative"
+      },
+      {
+        "jp": "先生はとても親切でした。",
+        "reading": "せんせいはとてもしんせつでした。",
+        "meaningId": "Gurunya sangat baik hati.",
+        "type": "positive"
+      },
+      {
+        "jp": "歌が上手じゃないです。",
+        "reading": "うたがじょうずじゃないです。",
+        "meaningId": "Saya tidak pandai menyanyi.",
+        "type": "negative"
+      }
+    ],
+    "notesId": {
+      "formation": "Sama seperti kata benda: kata sifat + です, lalu ganti akhirannya.\n静かです jadi 静かじゃないです, 静かでした, 静かじゃなかったです.",
+      "usage": "Di akhir kalimat な tidak dipakai. な hanya muncul sebelum kata benda, misalnya 静かな町 = kota yang tenang.",
+      "nuance": "きれい dan 嫌い berakhiran い tapi termasuk kata sifat-な. Jadi きれいじゃない, bukan きれくない."
+    },
+    "forms": [
+      {
+        "title": "tenang, sepi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "静かです",
+            "positiveRomaji": "shizuka desu",
+            "negative": "静かじゃないです",
+            "negativeRomaji": "shizuka ja nai desu"
+          },
+          {
+            "label": "Lampau",
+            "positive": "静かでした",
+            "positiveRomaji": "shizuka deshita",
+            "negative": "静かじゃなかったです",
+            "negativeRomaji": "shizuka ja nakatta desu"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "この部屋は＿＿。(tidak bersih)",
+      "options": [
+        "きれいじゃないです",
+        "きれくないです",
+        "きれいくないです",
+        "きれいじゃなかったです"
+      ],
+      "answerIndex": 0,
+      "explanationId": "きれい adalah kata sifat-な, jadi negatifnya きれいじゃないです."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Kemarin saya [BLANK] (senggang).",
+      "sentenceJp": "昨日は暇＿＿。",
+      "answer": "でした",
+      "answerReading": "でした",
+      "hintId": "Lampau kata sifat-な memakai でした."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Pekerjaan ini tidak mudah.'",
+      "answer": "この仕事は簡単じゃないです。",
+      "answerReading": "このしごとはかんたんじゃないです。",
+      "acceptableVariants": [],
+      "hintId": "Kata sifat-な + じゃないです."
+    }
+  },
+  {
+    "id": "gr_ja_686",
+    "pattern": "る・ない・た・なかった",
+    "romaji": "ru, nai, ta, nakatta",
+    "lang": "japanese",
+    "level": "JLPT N5",
+    "meaningId": "kata kerja kasual: melakukan, tidak, sudah, tidak (lampau)",
+    "examples": [
+      {
+        "jp": "毎日、日本語を勉強する。",
+        "reading": "まいにち、にほんごをべんきょうする。",
+        "meaningId": "Aku belajar bahasa Jepang setiap hari.",
+        "type": "positive"
+      },
+      {
+        "jp": "今日はどこにも行かない。",
+        "reading": "きょうはどこにもいかない。",
+        "meaningId": "Hari ini aku tidak pergi ke mana pun.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日、友達と映画を見た。",
+        "reading": "きのう、ともだちとえいがをみた。",
+        "meaningId": "Kemarin aku nonton film bareng teman.",
+        "type": "positive"
+      },
+      {
+        "jp": "朝ご飯を食べなかった。",
+        "reading": "あさごはんをたべなかった。",
+        "meaningId": "Aku tidak sarapan.",
+        "type": "negative"
+      },
+      {
+        "jp": "もう昼ご飯食べた？",
+        "reading": "もうひるごはんたべた？",
+        "meaningId": "Sudah makan siang?",
+        "type": "question"
+      },
+      {
+        "jp": "私はコーヒーを飲まない。",
+        "reading": "わたしはコーヒーをのまない。",
+        "meaningId": "Aku tidak minum kopi.",
+        "type": "negative"
+      },
+      {
+        "jp": "昨日は学校に行かなかった。",
+        "reading": "きのうはがっこうにいかなかった。",
+        "meaningId": "Kemarin aku tidak pergi ke sekolah.",
+        "type": "negative"
+      },
+      {
+        "jp": "明日、また来る。",
+        "reading": "あした、またくる。",
+        "meaningId": "Besok aku datang lagi.",
+        "type": "positive"
+      }
+    ],
+    "notesId": {
+      "formation": "Kelompok る (食べる): buang る, lalu tambah ない, た, なかった.\nKelompok う (飲む, 行く): bunyi akhirnya berubah, jadi 飲まない, 飲んだ, 飲まなかった.\nTidak beraturan: する jadi しない, した. 来る jadi こない, きた.",
+      "usage": "Dipakai ke teman dan keluarga. Untuk bertanya cukup naikkan nada di akhir: 食べた？ = sudah makan?",
+      "nuance": "ある (ada) punya bentuk negatif khusus: ない. Lampaunya なかった."
+    },
+    "forms": [
+      {
+        "title": "makan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "食べる",
+            "positiveRomaji": "taberu",
+            "negative": "食べない",
+            "negativeRomaji": "tabenai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "食べた",
+            "positiveRomaji": "tabeta",
+            "negative": "食べなかった",
+            "negativeRomaji": "tabenakatta"
+          }
+        ]
+      },
+      {
+        "title": "minum",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "飲む",
+            "positiveRomaji": "nomu",
+            "negative": "飲まない",
+            "negativeRomaji": "nomanai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "飲んだ",
+            "positiveRomaji": "nonda",
+            "negative": "飲まなかった",
+            "negativeRomaji": "nomanakatta"
+          }
+        ]
+      },
+      {
+        "title": "pergi",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "行く",
+            "positiveRomaji": "iku",
+            "negative": "行かない",
+            "negativeRomaji": "ikanai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "行った",
+            "positiveRomaji": "itta",
+            "negative": "行かなかった",
+            "negativeRomaji": "ikanakatta"
+          }
+        ]
+      },
+      {
+        "title": "melakukan",
+        "rows": [
+          {
+            "label": "Sekarang",
+            "positive": "する",
+            "positiveRomaji": "suru",
+            "negative": "しない",
+            "negativeRomaji": "shinai"
+          },
+          {
+            "label": "Lampau",
+            "positive": "した",
+            "positiveRomaji": "shita",
+            "negative": "しなかった",
+            "negativeRomaji": "shinakatta"
+          }
+        ]
+      }
+    ],
+    "quiz": {
+      "question": "昨日は学校に＿＿。(tidak pergi)",
+      "options": [
+        "行かなかった",
+        "行かない",
+        "行った",
+        "行くない"
+      ],
+      "answerIndex": 0,
+      "explanationId": "Negatif lampau kasual memakai なかった: 行かない jadi 行かなかった."
+    },
+    "fillInTheBlank": {
+      "sentenceId": "Aku [BLANK] (tidak makan) ikan.",
+      "sentenceJp": "私は魚を食べ＿＿。",
+      "answer": "ない",
+      "answerReading": "ない",
+      "hintId": "Kelompok る: buang る lalu tambah ない."
+    },
+    "constructionQuiz": {
+      "promptId": "Ucapkan dalam bahasa Jepang: 'Aku tidak nonton TV kemarin.'",
+      "answer": "昨日テレビを見なかった。",
+      "answerReading": "きのうテレビをみなかった。",
+      "acceptableVariants": [],
+      "hintId": "見る jadi 見なかった."
+    }
+  },
+  {
     "id": "gr_ja_1",
     "pattern": "ちゃいけない・じゃいけない",
     "romaji": "cha ikenai / ja ikenai",

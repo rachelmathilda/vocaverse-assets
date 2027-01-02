@@ -1,5 +1,614 @@
 [
   {
+    "id": "gr_zh_901",
+    "pattern": "吃・不吃・吃了・没吃",
+    "romaji": "chī, bù chī, chī le, méi chī",
+    "meaningEn": "Verbs: do, do not, did, did not.",
+    "notesEn": {
+      "formation": "The verb never changes. You only add a small word.\nDo not: 不 + verb.\nDid: verb + 了.\nDid not: 没 + verb, without 了.",
+      "usage": "不 is for habits, intentions, and the future. 没 is for things that did not happen.\n我不去 = I am not going.\n我没去 = I did not go.",
+      "nuance": "没 and 了 are not used together. 我没吃了 is wrong, say 我没吃. The tone of 不 becomes bú before a fourth tone: 不去 is read bú qù."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present / habit",
+            "positive": "吃",
+            "positiveRomaji": "chī",
+            "negative": "不吃",
+            "negativeRomaji": "bù chī"
+          },
+          {
+            "label": "Already happened",
+            "positive": "吃了",
+            "positiveRomaji": "chī le",
+            "negative": "没吃",
+            "negativeRomaji": "méi chī"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present / habit",
+            "positive": "去",
+            "positiveRomaji": "qù",
+            "negative": "不去",
+            "negativeRomaji": "bú qù"
+          },
+          {
+            "label": "Already happened",
+            "positive": "去了",
+            "positiveRomaji": "qù le",
+            "negative": "没去",
+            "negativeRomaji": "méi qù"
+          }
+        ]
+      },
+      {
+        "title": "to buy",
+        "rows": [
+          {
+            "label": "Present / habit",
+            "positive": "买",
+            "positiveRomaji": "mǎi",
+            "negative": "不买",
+            "negativeRomaji": "bù mǎi"
+          },
+          {
+            "label": "Already happened",
+            "positive": "买了",
+            "positiveRomaji": "mǎi le",
+            "negative": "没买",
+            "negativeRomaji": "méi mǎi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我每天吃面包。",
+        "pinyin": "wǒ měi tiān chī miàn bāo.",
+        "meaningEn": "I eat bread every day.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我不吃肉。",
+        "pinyin": "wǒ bù chī ròu.",
+        "meaningEn": "I do not eat meat.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我昨天买了一本书。",
+        "pinyin": "wǒ zuó tiān mǎi le yì běn shū.",
+        "meaningEn": "I bought a book yesterday.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我昨天没吃早饭。",
+        "pinyin": "wǒ zuó tiān méi chī zǎo fàn.",
+        "meaningEn": "I did not eat breakfast yesterday.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我明天去学校。",
+        "pinyin": "wǒ míng tiān qù xué xiào.",
+        "meaningEn": "I will go to school tomorrow.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我明天不去公司。",
+        "pinyin": "wǒ míng tiān bú qù gōng sī.",
+        "meaningEn": "I will not go to the office tomorrow.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "她昨天没来学校。",
+        "pinyin": "tā zuó tiān méi lái xué xiào.",
+        "meaningEn": "She did not come to school yesterday.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他已经走了。",
+        "pinyin": "tā yǐ jīng zǒu le.",
+        "meaningEn": "He has already left.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "我昨天＿＿早饭。(did not eat)",
+      "options": [
+        "没吃",
+        "不吃了",
+        "没吃了",
+        "吃了"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "Things that did not happen use 没, and 了 must be dropped."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "I [BLANK] (do not drink) coffee.",
+      "sentenceHanzi": "我___咖啡。",
+      "answer": "不喝",
+      "answerReading": "bù hē",
+      "hintEn": "Habits use 不."
+    },
+    "constructionQuiz": {
+      "promptEn": "Translate: 'I did not go yesterday.'",
+      "answer": "我昨天没去。",
+      "answerReading": "wǒ zuó tiān méi qù.",
+      "acceptableVariants": [],
+      "hintEn": "没 + verb, without 了."
+    }
+  },
+  {
+    "id": "gr_zh_902",
+    "pattern": "吗・了吗・还没",
+    "romaji": "ma, le ma, hái méi",
+    "meaningEn": "Questions: do you ~?, did you ~?, and the answer \"not yet\".",
+    "notesEn": {
+      "formation": "Add 吗 to the end of the sentence. The word order stays the same.\n你吃吗？ = do you eat?\n你吃了吗？ = did you eat?",
+      "usage": "Answer by repeating the verb.\n吃了 = yes, I did.\n没吃 = no, I did not.\n还没吃 = not yet.\nOther ways to ask: 你吃不吃？ or 你吃了没有？",
+      "nuance": "If there is already a question word such as 什么 or 哪儿, do not add 吗. 你买什么吗 is wrong, say 你买什么？"
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present / habit",
+            "positive": "吃吗？",
+            "positiveRomaji": "chī ma?",
+            "negative": "不吃吗？",
+            "negativeRomaji": "bù chī ma?"
+          },
+          {
+            "label": "Already happened",
+            "positive": "吃了吗？",
+            "positiveRomaji": "chī le ma?",
+            "negative": "没吃吗？",
+            "negativeRomaji": "méi chī ma?"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "你吃早饭了吗？",
+        "pinyin": "nǐ chī zǎo fàn le ma?",
+        "meaningEn": "Did you eat breakfast?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你喝咖啡吗？",
+        "pinyin": "nǐ hē kā fēi ma?",
+        "meaningEn": "Do you drink coffee?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你做作业了吗？",
+        "pinyin": "nǐ zuò zuò yè le ma?",
+        "meaningEn": "Did you do your homework?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你昨天去哪儿了？",
+        "pinyin": "nǐ zuó tiān qù nǎr le?",
+        "meaningEn": "Where did you go yesterday?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你买了什么？",
+        "pinyin": "nǐ mǎi le shén me?",
+        "meaningEn": "What did you buy?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你什么时候去中国？",
+        "pinyin": "nǐ shén me shí hou qù zhōng guó?",
+        "meaningEn": "When are you going to China?",
+        "type": "question"
+      },
+      {
+        "hanzi": "我已经吃了。",
+        "pinyin": "wǒ yǐ jīng chī le.",
+        "meaningEn": "I have already eaten.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我还没吃。",
+        "pinyin": "wǒ hái méi chī.",
+        "meaningEn": "I have not eaten yet.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "你吃午饭了吗？ (not yet)",
+      "options": [
+        "还没吃",
+        "吃了",
+        "不吃了吗",
+        "已经吃了"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "还没 + verb means \"not yet\"."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "Do you like tea[BLANK]?",
+      "sentenceHanzi": "你喜欢茶___？",
+      "answer": "吗",
+      "answerReading": "ma",
+      "hintEn": "Yes/no questions use 吗."
+    },
+    "constructionQuiz": {
+      "promptEn": "Translate: 'Has he come?'",
+      "answer": "他来了吗？",
+      "answerReading": "tā lái le ma?",
+      "acceptableVariants": [],
+      "hintEn": "Verb + 了吗."
+    }
+  },
+  {
+    "id": "gr_zh_903",
+    "pattern": "是・不是",
+    "romaji": "shì, bú shì",
+    "meaningEn": "Nouns: is, is not. The past uses the same form.",
+    "notesEn": {
+      "formation": "A + 是 + B = A is B.\nA + 不是 + B = A is not B.\nFor the past, add 以前 (before) or 昨天 (yesterday). 是 does not change.",
+      "usage": "Used for identity, jobs, and things. Ask with 吗 or 是不是: 你是学生吗？ or 你是不是学生？",
+      "nuance": "是 never takes 没 or 了. 没是 and 是了 are wrong. Do not use 是 with adjectives either: 她很漂亮, not 她是漂亮."
+    },
+    "forms": [
+      {
+        "title": "student",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "是学生",
+            "positiveRomaji": "shì xué sheng",
+            "negative": "不是学生",
+            "negativeRomaji": "bú shì xué sheng"
+          },
+          {
+            "label": "Past",
+            "positive": "以前是学生",
+            "positiveRomaji": "yǐ qián shì xué sheng",
+            "negative": "以前不是学生",
+            "negativeRomaji": "yǐ qián bú shì xué sheng"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我是大学生。",
+        "pinyin": "wǒ shì dà xué shēng.",
+        "meaningEn": "I am a university student.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我不是老师。",
+        "pinyin": "wǒ bú shì lǎo shī.",
+        "meaningEn": "I am not a teacher.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "昨天是星期天。",
+        "pinyin": "zuó tiān shì xīng qī tiān.",
+        "meaningEn": "Yesterday was Sunday.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "这不是我的书。",
+        "pinyin": "zhè bú shì wǒ de shū.",
+        "meaningEn": "This is not my book.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我妈妈以前是医生。",
+        "pinyin": "wǒ mā ma yǐ qián shì yī shēng.",
+        "meaningEn": "My mother used to be a doctor.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "他以前不是老师。",
+        "pinyin": "tā yǐ qián bú shì lǎo shī.",
+        "meaningEn": "He was not a teacher before.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他不是中国人。",
+        "pinyin": "tā bú shì zhōng guó rén.",
+        "meaningEn": "He is not Chinese.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "你是学生吗？",
+        "pinyin": "nǐ shì xué sheng ma?",
+        "meaningEn": "Are you a student?",
+        "type": "question"
+      }
+    ],
+    "quiz": {
+      "question": "他以前＿＿医生。(was not)",
+      "options": [
+        "不是",
+        "没是",
+        "是了",
+        "没有"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "是 is always negated with 不, even in the past."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "This [BLANK] (is not) water.",
+      "sentenceHanzi": "这___水。",
+      "answer": "不是",
+      "answerReading": "bú shì",
+      "hintEn": "Is not = 不是."
+    },
+    "constructionQuiz": {
+      "promptEn": "Translate: 'I am not a doctor.'",
+      "answer": "我不是医生。",
+      "answerReading": "wǒ bú shì yī shēng.",
+      "acceptableVariants": [],
+      "hintEn": "Person + 不是 + job."
+    }
+  },
+  {
+    "id": "gr_zh_904",
+    "pattern": "很・不・不太",
+    "romaji": "hěn, bù, bú tài",
+    "meaningEn": "Adjectives: is, is not, is not very. The past uses the same form.",
+    "notesEn": {
+      "formation": "Positive: 很 + adjective. Here 很 is mostly a link and does not always mean \"very\".\nNegative: 不 + adjective.\nSofter: 不太 + adjective.",
+      "usage": "For the past, just add a time word: 昨天很冷 = it was cold yesterday, 昨天不冷 = it was not cold yesterday.",
+      "nuance": "Adjective + 了 means a change, not the past: 天气冷了 = it has become cold. For 有, the negative is always 没有."
+    },
+    "forms": [
+      {
+        "title": "cold",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "很冷",
+            "positiveRomaji": "hěn lěng",
+            "negative": "不冷",
+            "negativeRomaji": "bù lěng"
+          },
+          {
+            "label": "Yesterday",
+            "positive": "昨天很冷",
+            "positiveRomaji": "zuó tiān hěn lěng",
+            "negative": "昨天不冷",
+            "negativeRomaji": "zuó tiān bù lěng"
+          }
+        ]
+      },
+      {
+        "title": "expensive",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "很贵",
+            "positiveRomaji": "hěn guì",
+            "negative": "不贵",
+            "negativeRomaji": "bú guì"
+          },
+          {
+            "label": "Past",
+            "positive": "以前很贵",
+            "positiveRomaji": "yǐ qián hěn guì",
+            "negative": "以前不贵",
+            "negativeRomaji": "yǐ qián bú guì"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "这个包很贵。",
+        "pinyin": "zhè gè bāo hěn guì.",
+        "meaningEn": "This bag is expensive.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "这个包不贵。",
+        "pinyin": "zhè gè bāo bú guì.",
+        "meaningEn": "This bag is not expensive.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "昨天很冷。",
+        "pinyin": "zuó tiān hěn lěng.",
+        "meaningEn": "It was cold yesterday.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "昨天不热。",
+        "pinyin": "zuó tiān bú rè.",
+        "meaningEn": "It was not hot yesterday.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "考试不太难。",
+        "pinyin": "kǎo shì bú tài nán.",
+        "meaningEn": "The test was not very difficult.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "今天天气不好。",
+        "pinyin": "jīn tiān tiān qì bù hǎo.",
+        "meaningEn": "The weather is not good today.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我今天不忙。",
+        "pinyin": "wǒ jīn tiān bù máng.",
+        "meaningEn": "I am not busy today.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "那个电影很有意思。",
+        "pinyin": "nà gè diàn yǐng hěn yǒu yì si.",
+        "meaningEn": "That movie is interesting.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "昨天＿＿。(was not cold)",
+      "options": [
+        "不冷",
+        "没冷",
+        "不冷了吗",
+        "冷了"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "Adjectives are negated with 不, even for yesterday."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "This room [BLANK] (is not big).",
+      "sentenceHanzi": "这个房间___。",
+      "answer": "不大",
+      "answerReading": "bú dà",
+      "hintEn": "不 + adjective."
+    },
+    "constructionQuiz": {
+      "promptEn": "Translate: 'I am not tired.'",
+      "answer": "我不累。",
+      "answerReading": "wǒ bú lèi.",
+      "acceptableVariants": [],
+      "hintEn": "不 + 累."
+    }
+  },
+  {
+    "id": "gr_zh_905",
+    "pattern": "有・没有・过・没过",
+    "romaji": "yǒu, méi yǒu, guo, méi guo",
+    "meaningEn": "Have / do not have, and have ever / have never.",
+    "notesEn": {
+      "formation": "Have: 有. Do not have: 没有.\nHave done before: verb + 过.\nHave never done: 没 + verb + 过.",
+      "usage": "去过 = have been there (life experience). 去了 = went (a specific event).",
+      "nuance": "有 never takes 不. 不有 is wrong. Unlike 了, 过 stays even with 没: 没去过."
+    },
+    "forms": [
+      {
+        "title": "to have time",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "有时间",
+            "positiveRomaji": "yǒu shí jiān",
+            "negative": "没有时间",
+            "negativeRomaji": "méi yǒu shí jiān"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Experience",
+            "positive": "去过",
+            "positiveRomaji": "qù guo",
+            "negative": "没去过",
+            "negativeRomaji": "méi qù guo"
+          }
+        ]
+      },
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Experience",
+            "positive": "吃过",
+            "positiveRomaji": "chī guo",
+            "negative": "没吃过",
+            "negativeRomaji": "méi chī guo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "我有一个弟弟。",
+        "pinyin": "wǒ yǒu yí gè dì di.",
+        "meaningEn": "I have a younger brother.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我没有哥哥。",
+        "pinyin": "wǒ méi yǒu gē ge.",
+        "meaningEn": "I do not have an older brother.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我今天没有时间。",
+        "pinyin": "wǒ jīn tiān méi yǒu shí jiān.",
+        "meaningEn": "I do not have time today.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "我去过北京。",
+        "pinyin": "wǒ qù guo běi jīng.",
+        "meaningEn": "I have been to Beijing.",
+        "type": "positive"
+      },
+      {
+        "hanzi": "我没去过中国。",
+        "pinyin": "wǒ méi qù guo zhōng guó.",
+        "meaningEn": "I have never been to China.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "他没看过这个电影。",
+        "pinyin": "tā méi kàn guo zhè gè diàn yǐng.",
+        "meaningEn": "He has never seen this movie.",
+        "type": "negative"
+      },
+      {
+        "hanzi": "你吃过中国菜吗？",
+        "pinyin": "nǐ chī guo zhōng guó cài ma?",
+        "meaningEn": "Have you ever eaten Chinese food?",
+        "type": "question"
+      },
+      {
+        "hanzi": "你有时间吗？",
+        "pinyin": "nǐ yǒu shí jiān ma?",
+        "meaningEn": "Do you have time?",
+        "type": "question"
+      }
+    ],
+    "quiz": {
+      "question": "我＿＿日本。(have never been to)",
+      "options": [
+        "没去过",
+        "不去过",
+        "没去了",
+        "不有去"
+      ],
+      "answerIndex": 0,
+      "explanationEn": "Have never: 没 + verb + 过."
+    },
+    "fillInTheBlank": {
+      "sentenceEn": "I [BLANK] (do not have) a car.",
+      "sentenceHanzi": "我___车。",
+      "answer": "没有",
+      "answerReading": "méi yǒu",
+      "hintEn": "The negative of 有 is always 没有."
+    },
+    "constructionQuiz": {
+      "promptEn": "Translate: 'I have never drunk this tea.'",
+      "answer": "我没喝过这个茶。",
+      "answerReading": "wǒ méi hē guo zhè gè chá.",
+      "acceptableVariants": [],
+      "hintEn": "没 + 喝过."
+    }
+  },
+  {
     "id": "gr_zh_1",
     "meaningEn": "Prefixes 小- (small/dear) and 第- (ordinal number marker)",
     "notesEn": {

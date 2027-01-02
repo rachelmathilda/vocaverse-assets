@@ -1,5 +1,780 @@
 [
   {
+    "id": "ko_grammar_901",
+    "pattern": "아/어요・안・았/었어요・안 았/었어요",
+    "romaji": "a/eoyo, an, at/eosseoyo, an at/eosseoyo",
+    "meaning": "Polite verbs: do, do not, did, did not.",
+    "notes": {
+      "formation": "Negative: put 안 right before the verb.\nPast: change the ending 아/어요 to 았/었어요.\n먹어요 becomes 안 먹어요, 먹었어요, 안 먹었어요.",
+      "usage": "This is the everyday polite form. It works with almost anyone, including people you have just met. 먹어요 also covers habits and near plans.",
+      "nuance": "With noun + 하다 verbs, 안 goes in the middle: 공부 안 해요, not 안 공부해요. When something stops you, use 못: 못 가요 = I cannot go."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "먹어요",
+            "positiveRomaji": "meogeoyo",
+            "negative": "안 먹어요",
+            "negativeRomaji": "an meogeoyo"
+          },
+          {
+            "label": "Past",
+            "positive": "먹었어요",
+            "positiveRomaji": "meogeosseoyo",
+            "negative": "안 먹었어요",
+            "negativeRomaji": "an meogeosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "가요",
+            "positiveRomaji": "gayo",
+            "negative": "안 가요",
+            "negativeRomaji": "an gayo"
+          },
+          {
+            "label": "Past",
+            "positive": "갔어요",
+            "positiveRomaji": "gasseoyo",
+            "negative": "안 갔어요",
+            "negativeRomaji": "an gasseoyo"
+          }
+        ]
+      },
+      {
+        "title": "to study",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "공부해요",
+            "positiveRomaji": "gongbuhaeyo",
+            "negative": "공부 안 해요",
+            "negativeRomaji": "gongbu an haeyo"
+          },
+          {
+            "label": "Past",
+            "positive": "공부했어요",
+            "positiveRomaji": "gongbuhaesseoyo",
+            "negative": "공부 안 했어요",
+            "negativeRomaji": "gongbu an haesseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 아침마다 빵을 먹어요.",
+        "romaja": "jeoneun achimmada ppangeul meogeoyo.",
+        "meaning": "I eat bread every morning.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 고기를 안 먹어요.",
+        "romaja": "jeoneun gogireul an meogeoyo.",
+        "meaning": "I do not eat meat.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 영화를 봤어요.",
+        "romaja": "eoje yeonghwareul bwasseoyo.",
+        "meaning": "I watched a movie yesterday.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 아무것도 안 먹었어요.",
+        "romaja": "eojeneun amugeotdo an meogeosseoyo.",
+        "meaning": "I did not eat anything yesterday.",
+        "type": "negative"
+      },
+      {
+        "hangul": "내일 학교에 가요.",
+        "romaja": "naeil hakgyoe gayo.",
+        "meaning": "I am going to school tomorrow.",
+        "type": "positive"
+      },
+      {
+        "hangul": "내일은 회사에 안 가요.",
+        "romaja": "naeireun hoesae an gayo.",
+        "meaning": "I am not going to the office tomorrow.",
+        "type": "negative"
+      },
+      {
+        "hangul": "지난주에 부산에 갔어요.",
+        "romaja": "jinanjue busane gasseoyo.",
+        "meaning": "I went to Busan last week.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 공부 안 했어요.",
+        "romaja": "eojeneun gongbu an haesseoyo.",
+        "meaning": "I did not study yesterday.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "어제 저는 밥을 ＿＿. (did not eat)",
+      "options": [
+        "안 먹었어요",
+        "안 먹어요",
+        "먹었어요",
+        "먹어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "어제 (yesterday) points to the past, so use 안 + 먹었어요."
+    },
+    "fillInTheBlank": {
+      "sentence": "I [BLANK] (did not go) to school yesterday.",
+      "sentenceHangul": "어제 학교에 ___.",
+      "answer": "안 갔어요",
+      "answerReading": "an gasseoyo",
+      "hint": "안 + the past form 갔어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'I do not drink coffee.'",
+      "answer": "저는 커피를 안 마셔요.",
+      "answerReading": "jeoneun keopireul an masyeoyo.",
+      "acceptableVariants": [],
+      "hint": "안 right before 마셔요."
+    }
+  },
+  {
+    "id": "ko_grammar_902",
+    "pattern": "아/어요?・았/었어요?",
+    "romaji": "a/eoyo?, at/eosseoyo?",
+    "meaning": "Questions: do you ~? and did you ~?",
+    "notes": {
+      "formation": "The sentence is exactly the same as a statement. Just raise your tone at the end.\n먹어요? = do you eat?\n먹었어요? = did you eat?",
+      "usage": "Answer with 네 (yes) or 아니요 (no), then repeat the verb.\n네, 먹었어요 = yes, I did.\n아니요, 안 먹었어요 = no, I did not.\n아직 안 먹었어요 = not yet.",
+      "nuance": "\"Not yet\" uses 아직 + 안 + the past form: 아직 안 했어요 = I have not done it yet."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "먹어요?",
+            "positiveRomaji": "meogeoyo?",
+            "negative": "안 먹어요?",
+            "negativeRomaji": "an meogeoyo?"
+          },
+          {
+            "label": "Past",
+            "positive": "먹었어요?",
+            "positiveRomaji": "meogeosseoyo?",
+            "negative": "안 먹었어요?",
+            "negativeRomaji": "an meogeosseoyo?"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "아침을 먹었어요?",
+        "romaja": "achimeul meogeosseoyo?",
+        "meaning": "Did you eat breakfast?",
+        "type": "question"
+      },
+      {
+        "hangul": "커피를 마셔요?",
+        "romaja": "keopireul masyeoyo?",
+        "meaning": "Do you drink coffee?",
+        "type": "question"
+      },
+      {
+        "hangul": "숙제를 했어요?",
+        "romaja": "sukjereul haesseoyo?",
+        "meaning": "Did you do your homework?",
+        "type": "question"
+      },
+      {
+        "hangul": "어제 어디에 갔어요?",
+        "romaja": "eoje eodie gasseoyo?",
+        "meaning": "Where did you go yesterday?",
+        "type": "question"
+      },
+      {
+        "hangul": "뭐를 샀어요?",
+        "romaja": "mworeul sasseoyo?",
+        "meaning": "What did you buy?",
+        "type": "question"
+      },
+      {
+        "hangul": "언제 한국에 가요?",
+        "romaja": "eonje hanguge gayo?",
+        "meaning": "When are you going to Korea?",
+        "type": "question"
+      },
+      {
+        "hangul": "네, 벌써 먹었어요.",
+        "romaja": "ne beolsseo meogeosseoyo.",
+        "meaning": "Yes, I already ate.",
+        "type": "positive"
+      },
+      {
+        "hangul": "아니요, 아직 안 먹었어요.",
+        "romaja": "aniyo ajik an meogeosseoyo.",
+        "meaning": "No, I have not eaten yet.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "점심을 먹었어요? (not yet)",
+      "options": [
+        "아직 안 먹었어요",
+        "네, 먹었어요",
+        "네, 먹어요",
+        "안 먹어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "아직 안 + the past form means \"not yet\"."
+    },
+    "fillInTheBlank": {
+      "sentence": "[BLANK] (Did you watch) that movie?",
+      "sentenceHangul": "그 영화를 ___?",
+      "answer": "봤어요",
+      "answerReading": "bwasseoyo",
+      "hint": "Use the past form with a rising tone."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'When did you come?'",
+      "answer": "언제 왔어요?",
+      "answerReading": "eonje wasseoyo?",
+      "acceptableVariants": [],
+      "hint": "Question word + the past form."
+    }
+  },
+  {
+    "id": "ko_grammar_903",
+    "pattern": "이에요/예요・이/가 아니에요・이었어요/였어요・이/가 아니었어요",
+    "romaji": "ieyo/yeyo, i/ga anieyo, ieosseoyo/yeosseoyo, i/ga anieosseoyo",
+    "meaning": "Nouns: is, is not, was, was not.",
+    "notes": {
+      "formation": "Ends in a consonant: 학생이에요, 학생이었어요.\nEnds in a vowel: 의사예요, 의사였어요.\nNegative: noun + 이/가 아니에요. Its past is 이/가 아니었어요.",
+      "usage": "Used for identity, jobs, days, and things.",
+      "nuance": "Never use 안 with nouns. 안 학생이에요 is wrong. Say 학생이 아니에요."
+    },
+    "forms": [
+      {
+        "title": "student",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "학생이에요",
+            "positiveRomaji": "haksaengieyo",
+            "negative": "학생이 아니에요",
+            "negativeRomaji": "haksaengi anieyo"
+          },
+          {
+            "label": "Past",
+            "positive": "학생이었어요",
+            "positiveRomaji": "haksaengieosseoyo",
+            "negative": "학생이 아니었어요",
+            "negativeRomaji": "haksaengi anieosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "doctor",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "의사예요",
+            "positiveRomaji": "uisayeyo",
+            "negative": "의사가 아니에요",
+            "negativeRomaji": "uisaga anieyo"
+          },
+          {
+            "label": "Past",
+            "positive": "의사였어요",
+            "positiveRomaji": "uisayeosseoyo",
+            "negative": "의사가 아니었어요",
+            "negativeRomaji": "uisaga anieosseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 대학생이에요.",
+        "romaja": "jeoneun daehaksaengieyo.",
+        "meaning": "I am a university student.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 선생님이 아니에요.",
+        "romaja": "jeoneun seonsaengnimi anieyo.",
+        "meaning": "I am not a teacher.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 일요일이었어요.",
+        "romaja": "eojeneun iryoirieosseoyo.",
+        "meaning": "Yesterday was Sunday.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 휴일이 아니었어요.",
+        "romaja": "eojeneun hyuiri anieosseoyo.",
+        "meaning": "Yesterday was not a holiday.",
+        "type": "negative"
+      },
+      {
+        "hangul": "이것은 제 책이 아니에요.",
+        "romaja": "igeoseun je chaegi anieyo.",
+        "meaning": "This is not my book.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어머니는 의사였어요.",
+        "romaja": "eomeonineun uisayeosseoyo.",
+        "meaning": "My mother was a doctor.",
+        "type": "positive"
+      },
+      {
+        "hangul": "여기는 옛날에 학교였어요.",
+        "romaja": "yeogineun yennare hakgyoyeosseoyo.",
+        "meaning": "This place used to be a school.",
+        "type": "positive"
+      },
+      {
+        "hangul": "그 사람은 제 친구가 아니에요.",
+        "romaja": "geu sarameun je chinguga anieyo.",
+        "meaning": "That person is not my friend.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "저는 의사＿＿. (am not)",
+      "options": [
+        "가 아니에요",
+        "안 이에요",
+        "안 예요",
+        "이 안 해요"
+      ],
+      "answerIndex": 0,
+      "explanation": "Noun negatives use 이/가 아니에요. 의사 ends in a vowel, so use 가."
+    },
+    "fillInTheBlank": {
+      "sentence": "Yesterday [BLANK] (was Saturday).",
+      "sentenceHangul": "어제는 토요일___.",
+      "answer": "이었어요",
+      "answerReading": "ieosseoyo",
+      "hint": "토요일 ends in a consonant, so use 이었어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'This is not water.'",
+      "answer": "이것은 물이 아니에요.",
+      "answerReading": "igeoseun muri anieyo.",
+      "acceptableVariants": [],
+      "hint": "물 ends in a consonant, so it is 물이 아니에요."
+    }
+  },
+  {
+    "id": "ko_grammar_904",
+    "pattern": "커요・안 커요・컸어요・안 컸어요",
+    "romaji": "keoyo, an keoyo, keosseoyo, an keosseoyo",
+    "meaning": "Adjectives: is, is not, was, was not.",
+    "notes": {
+      "formation": "Korean adjectives change just like verbs.\n커요 becomes 안 커요, 컸어요, 안 컸어요.\nThe negative can also use 지 않아요: 크지 않아요, 크지 않았어요.",
+      "usage": "Both mean the same. 안 is more common in speech, while 지 않아요 sounds softer and suits longer adjectives.",
+      "nuance": "Some words have their own opposite: 있어요 (there is) becomes 없어요, 맛있어요 (tasty) becomes 맛없어요, 재미있어요 (fun) becomes 재미없어요."
+    },
+    "forms": [
+      {
+        "title": "big",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "커요",
+            "positiveRomaji": "keoyo",
+            "negative": "안 커요",
+            "negativeRomaji": "an keoyo"
+          },
+          {
+            "label": "Past",
+            "positive": "컸어요",
+            "positiveRomaji": "keosseoyo",
+            "negative": "안 컸어요",
+            "negativeRomaji": "an keosseoyo"
+          }
+        ]
+      },
+      {
+        "title": "expensive",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "비싸요",
+            "positiveRomaji": "bissayo",
+            "negative": "비싸지 않아요",
+            "negativeRomaji": "bissaji anayo"
+          },
+          {
+            "label": "Past",
+            "positive": "비쌌어요",
+            "positiveRomaji": "bissasseoyo",
+            "negative": "비싸지 않았어요",
+            "negativeRomaji": "bissaji anasseoyo"
+          }
+        ]
+      },
+      {
+        "title": "there is",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "있어요",
+            "positiveRomaji": "isseoyo",
+            "negative": "없어요",
+            "negativeRomaji": "eopseoyo"
+          },
+          {
+            "label": "Past",
+            "positive": "있었어요",
+            "positiveRomaji": "isseosseoyo",
+            "negative": "없었어요",
+            "negativeRomaji": "eopseosseoyo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "이 가방은 비싸요.",
+        "romaja": "i gabangeun bissayo.",
+        "meaning": "This bag is expensive.",
+        "type": "positive"
+      },
+      {
+        "hangul": "이 가방은 안 비싸요.",
+        "romaja": "i gabangeun an bissayo.",
+        "meaning": "This bag is not expensive.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 너무 추웠어요.",
+        "romaja": "eojeneun neomu chuwosseoyo.",
+        "meaning": "It was very cold yesterday.",
+        "type": "positive"
+      },
+      {
+        "hangul": "어제는 안 더웠어요.",
+        "romaja": "eojeneun an deowosseoyo.",
+        "meaning": "It was not hot yesterday.",
+        "type": "negative"
+      },
+      {
+        "hangul": "영화가 재미있었어요.",
+        "romaja": "yeonghwaga jaemiisseosseoyo.",
+        "meaning": "The movie was fun.",
+        "type": "positive"
+      },
+      {
+        "hangul": "시험이 어렵지 않았어요.",
+        "romaja": "siheomi eoryeopji anasseoyo.",
+        "meaning": "The test was not difficult.",
+        "type": "negative"
+      },
+      {
+        "hangul": "오늘은 날씨가 좋지 않아요.",
+        "romaja": "oneureun nalssiga jochi anayo.",
+        "meaning": "The weather is not good today.",
+        "type": "negative"
+      },
+      {
+        "hangul": "지금은 시간이 없어요.",
+        "romaja": "jigeumeun sigani eopseoyo.",
+        "meaning": "I have no time right now.",
+        "type": "negative"
+      }
+    ],
+    "quiz": {
+      "question": "이 음식은 ＿＿. (is not tasty)",
+      "options": [
+        "맛없어요",
+        "안 맛있었어요",
+        "맛있었어요",
+        "맛있어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "The opposite of 맛있어요 is 맛없어요."
+    },
+    "fillInTheBlank": {
+      "sentence": "This house [BLANK] (is not big).",
+      "sentenceHangul": "이 집은 ___.",
+      "answer": "안 커요",
+      "answerReading": "an keoyo",
+      "hint": "안 + 커요. 크지 않아요 is also right."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'It was not cold yesterday.'",
+      "answer": "어제는 안 추웠어요.",
+      "answerReading": "eojeneun an chuwosseoyo.",
+      "acceptableVariants": [],
+      "hint": "안 + the past form 추웠어요."
+    }
+  },
+  {
+    "id": "ko_grammar_905",
+    "pattern": "습니다・지 않습니다・았/었습니다・지 않았습니다",
+    "romaji": "seumnida, ji anseumnida, at/eotseumnida, ji anatseumnida",
+    "meaning": "Formal forms: do, do not, did, did not.",
+    "notes": {
+      "formation": "Stem ending in a consonant + 습니다: 먹습니다.\nStem ending in a vowel + ㅂ니다: 갑니다.\nNegative: stem + 지 않습니다. Past: 았/었습니다. Past negative: 지 않았습니다.",
+      "usage": "Used in news, presentations, meetings, announcements, and official writing. To ask, change 다 to 까: 먹습니까?",
+      "nuance": "In formal speech, 지 않습니다 is more common than 안. For nouns: 학생입니다 (is) and 학생이 아닙니다 (is not)."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "먹습니다",
+            "positiveRomaji": "meokseumnida",
+            "negative": "먹지 않습니다",
+            "negativeRomaji": "meokji anseumnida"
+          },
+          {
+            "label": "Past",
+            "positive": "먹었습니다",
+            "positiveRomaji": "meogeotseumnida",
+            "negative": "먹지 않았습니다",
+            "negativeRomaji": "meokji anatseumnida"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "갑니다",
+            "positiveRomaji": "gamnida",
+            "negative": "가지 않습니다",
+            "negativeRomaji": "gaji anseumnida"
+          },
+          {
+            "label": "Past",
+            "positive": "갔습니다",
+            "positiveRomaji": "gatseumnida",
+            "negative": "가지 않았습니다",
+            "negativeRomaji": "gaji anatseumnida"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "저는 매일 회사에 갑니다.",
+        "romaja": "jeoneun maeil hoesae gamnida.",
+        "meaning": "I go to the office every day.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 술을 마시지 않습니다.",
+        "romaja": "jeoneun sureul masiji anseumnida.",
+        "meaning": "I do not drink alcohol.",
+        "type": "negative"
+      },
+      {
+        "hangul": "회의가 세 시에 끝났습니다.",
+        "romaja": "hoeuiga se sie kkeunnatseumnida.",
+        "meaning": "The meeting ended at three.",
+        "type": "positive"
+      },
+      {
+        "hangul": "기차가 아직 도착하지 않았습니다.",
+        "romaja": "gichaga ajik dochakaji anatseumnida.",
+        "meaning": "The train has not arrived yet.",
+        "type": "negative"
+      },
+      {
+        "hangul": "오늘은 가게가 문을 열지 않습니다.",
+        "romaja": "oneureun gagega muneul yeolji anseumnida.",
+        "meaning": "The store is not open today.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 이메일을 보냈습니다.",
+        "romaja": "eoje imeireul bonaetseumnida.",
+        "meaning": "I sent the email yesterday.",
+        "type": "positive"
+      },
+      {
+        "hangul": "저는 한국 사람이 아닙니다.",
+        "romaja": "jeoneun hanguk sarami animnida.",
+        "meaning": "I am not Korean.",
+        "type": "negative"
+      },
+      {
+        "hangul": "한국어를 공부합니다.",
+        "romaja": "hangugeoreul gongbuhamnida.",
+        "meaning": "I study Korean.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "어제 회의에 ＿＿. (did not go, formal)",
+      "options": [
+        "가지 않았습니다",
+        "가지 않습니다",
+        "갔습니다",
+        "갑니다"
+      ],
+      "answerIndex": 0,
+      "explanation": "Formal past negative: stem 가 + 지 않았습니다."
+    },
+    "fillInTheBlank": {
+      "sentence": "I [BLANK] (do not eat) meat. (formal)",
+      "sentenceHangul": "저는 고기를 먹___.",
+      "answer": "지 않습니다",
+      "answerReading": "ji anseumnida",
+      "hint": "Stem 먹 + 지 않습니다."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'I do not drink coffee. (formal)'",
+      "answer": "저는 커피를 마시지 않습니다.",
+      "answerReading": "jeoneun keopireul masiji anseumnida.",
+      "acceptableVariants": [],
+      "hint": "마시 + 지 않습니다."
+    }
+  },
+  {
+    "id": "ko_grammar_906",
+    "pattern": "아/어・안 아/어・았/었어・안 았/었어",
+    "romaji": "a/eo, an a/eo, at/eosseo, an at/eosseo",
+    "meaning": "Casual forms (banmal): do, do not, did, did not.",
+    "notes": {
+      "formation": "Drop 요 from the polite form.\n먹어요 becomes 먹어. 안 먹었어요 becomes 안 먹었어.\nNouns: 학생이야, 의사야. The negative is 학생이 아니야.",
+      "usage": "Only for close friends, younger siblings, or people who are clearly younger and already close to you.",
+      "nuance": "When in doubt, use 요. In casual speech 저 (I) becomes 나, 네 (yes) becomes 응, and 아니요 (no) becomes 아니."
+    },
+    "forms": [
+      {
+        "title": "to eat",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "먹어",
+            "positiveRomaji": "meogeo",
+            "negative": "안 먹어",
+            "negativeRomaji": "an meogeo"
+          },
+          {
+            "label": "Past",
+            "positive": "먹었어",
+            "positiveRomaji": "meogeosseo",
+            "negative": "안 먹었어",
+            "negativeRomaji": "an meogeosseo"
+          }
+        ]
+      },
+      {
+        "title": "to go",
+        "rows": [
+          {
+            "label": "Present",
+            "positive": "가",
+            "positiveRomaji": "ga",
+            "negative": "안 가",
+            "negativeRomaji": "an ga"
+          },
+          {
+            "label": "Past",
+            "positive": "갔어",
+            "positiveRomaji": "gasseo",
+            "negative": "안 갔어",
+            "negativeRomaji": "an gasseo"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hangul": "나는 매일 한국어를 공부해.",
+        "romaja": "naneun maeil hangugeoreul gongbuhae.",
+        "meaning": "I study Korean every day.",
+        "type": "positive"
+      },
+      {
+        "hangul": "나는 오늘 아무 데도 안 가.",
+        "romaja": "naneun oneul amu dedo an ga.",
+        "meaning": "I am not going anywhere today.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제 친구랑 영화를 봤어.",
+        "romaja": "eoje chingurang yeonghwareul bwasseo.",
+        "meaning": "I watched a movie with a friend yesterday.",
+        "type": "positive"
+      },
+      {
+        "hangul": "아침을 안 먹었어.",
+        "romaja": "achimeul an meogeosseo.",
+        "meaning": "I did not eat breakfast.",
+        "type": "negative"
+      },
+      {
+        "hangul": "벌써 점심 먹었어?",
+        "romaja": "beolsseo jeomsim meogeosseo?",
+        "meaning": "Did you eat lunch already?",
+        "type": "question"
+      },
+      {
+        "hangul": "나는 커피를 안 마셔.",
+        "romaja": "naneun keopireul an masyeo.",
+        "meaning": "I do not drink coffee.",
+        "type": "negative"
+      },
+      {
+        "hangul": "어제는 학교에 안 갔어.",
+        "romaja": "eojeneun hakgyoe an gasseo.",
+        "meaning": "I did not go to school yesterday.",
+        "type": "negative"
+      },
+      {
+        "hangul": "내일 또 올게.",
+        "romaja": "naeil tto olge.",
+        "meaning": "I will come again tomorrow.",
+        "type": "positive"
+      }
+    ],
+    "quiz": {
+      "question": "어제 학교에 ＿＿. (did not go, casual)",
+      "options": [
+        "안 갔어",
+        "안 가",
+        "갔어",
+        "안 갔어요"
+      ],
+      "answerIndex": 0,
+      "explanation": "Casual past negative: 안 갔어. 안 갔어요 is the polite form."
+    },
+    "fillInTheBlank": {
+      "sentence": "I [BLANK] (do not eat) fish.",
+      "sentenceHangul": "나는 생선을 ___.",
+      "answer": "안 먹어",
+      "answerReading": "an meogeo",
+      "hint": "Drop 요 from 안 먹어요."
+    },
+    "constructionQuiz": {
+      "prompt": "Translate: 'I did not watch TV yesterday.'",
+      "answer": "어제 텔레비전을 안 봤어.",
+      "answerReading": "eoje tellebijeoneul an bwasseo.",
+      "acceptableVariants": [],
+      "hint": "안 + 봤어."
+    }
+  },
+  {
     "id": "ko_grammar_001",
     "pattern": "N이/가 있다",
     "meaning": "To have/possess something.",
